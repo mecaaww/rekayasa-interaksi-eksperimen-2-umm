@@ -1,0 +1,175 @@
+[
+  {
+    "id": "demo-01",
+    "title": "Evaluasi Usability Sistem Informasi Akademik Menggunakan Metode System Usability Scale",
+    "author": "Nadia Putri",
+    "year": 2025,
+    "program": "Informatika",
+    "type": "Skripsi",
+    "keywords": [
+      "usability",
+      "sistem informasi",
+      "SUS",
+      "akademik"
+    ],
+    "abstract": "Contoh penelitian evaluasi kemudahan penggunaan sistem informasi akademik. Skenario membahas pencarian informasi, navigasi, dan penggunaan fitur utama. Abstrak ini merupakan data simulasi untuk menguji antarmuka repository dan tidak mewakili publikasi nyata."
+  },
+  {
+    "id": "demo-02",
+    "title": "Perancangan Pengalaman Pengguna Aplikasi Perpustakaan Digital dengan Pendekatan Design Thinking",
+    "author": "Arif Pratama",
+    "year": 2024,
+    "program": "Informatika",
+    "type": "Skripsi",
+    "keywords": [
+      "user experience",
+      "perpustakaan",
+      "design thinking",
+      "usability"
+    ],
+    "abstract": "Contoh kajian perancangan pengalaman pengguna pada aplikasi perpustakaan digital. Alur yang dibahas meliputi penelusuran koleksi dan akses informasi buku. Seluruh informasi karya ini disusun sebagai data contoh untuk pengujian prototipe."
+  },
+  {
+    "id": "demo-03",
+    "title": "Pengembangan Sistem Informasi Pengelolaan Inventaris Berbasis Web",
+    "author": "Dimas Saputra",
+    "year": 2023,
+    "program": "Informatika",
+    "type": "Skripsi",
+    "keywords": [
+      "sistem informasi",
+      "inventaris",
+      "web"
+    ],
+    "abstract": "Contoh pengembangan aplikasi inventaris berbasis web untuk pencatatan dan penelusuran barang. Karya fiktif ini membantu pengujian pencarian berdasarkan judul, penulis, program studi, dan tahun terbit."
+  },
+  {
+    "id": "demo-04",
+    "title": "Analisis Pengaruh Literasi Digital terhadap Kemandirian Belajar Mahasiswa",
+    "author": "Salma Azzahra",
+    "year": 2025,
+    "program": "Pendidikan Bahasa Indonesia",
+    "type": "Artikel",
+    "keywords": [
+      "literasi digital",
+      "pendidikan",
+      "mahasiswa"
+    ],
+    "abstract": "Contoh topik penelitian mengenai literasi digital dan proses belajar mandiri mahasiswa. Konten ini bukan temuan penelitian yang sebenarnya, melainkan data simulasi untuk menguji variasi hasil pencarian."
+  },
+  {
+    "id": "demo-05",
+    "title": "Strategi Komunikasi Pemasaran Usaha Mikro melalui Media Sosial",
+    "author": "Raka Wicaksana",
+    "year": 2024,
+    "program": "Ilmu Komunikasi",
+    "type": "Skripsi",
+    "keywords": [
+      "komunikasi",
+      "pemasaran",
+      "media sosial",
+      "UMKM"
+    ],
+    "abstract": "Contoh kajian strategi komunikasi pemasaran pada media sosial. Data karya dan penulis bersifat fiktif dan digunakan untuk menunjukkan tampilan metadata serta detail referensi pada prototipe."
+  },
+  {
+    "id": "demo-06",
+    "title": "Penerapan Machine Learning untuk Klasifikasi Sentimen Ulasan Aplikasi",
+    "author": "Fajar Ramadhan",
+    "year": 2025,
+    "program": "Informatika",
+    "type": "Artikel",
+    "keywords": [
+      "machine learning",
+      "sentimen",
+      "klasifikasi"
+    ],
+    "abstract": "Contoh topik penerapan pembelajaran mesin pada ulasan aplikasi. Abstrak simulasi ini menyediakan konteks pencarian tanpa mengklaim hasil eksperimen atau nilai akurasi penelitian."
+  },
+  {
+    "id": "demo-07",
+    "title": "Hubungan Dukungan Sosial dengan Stres Akademik pada Mahasiswa Tingkat Akhir",
+    "author": "Alya Maharani",
+    "year": 2023,
+    "program": "Psikologi",
+    "type": "Skripsi",
+    "keywords": [
+      "psikologi",
+      "stres akademik",
+      "mahasiswa"
+    ],
+    "abstract": "Contoh topik tentang dukungan sosial dan stres akademik. Seluruh metadata bersifat fiktif untuk kebutuhan pengujian hasil pencarian, bukan sumber rujukan ilmiah."
+  },
+  {
+    "id": "demo-08",
+    "title": "Perancangan Antarmuka Pencarian Repository Berbasis Kebutuhan Pengguna",
+    "author": "Nadia Putri",
+    "year": 2024,
+    "program": "Informatika",
+    "type": "Artikel",
+    "keywords": [
+      "repository",
+      "antarmuka",
+      "user experience",
+      "usability"
+    ],
+    "abstract": "Contoh kajian antarmuka pencarian repository dengan perhatian pada pencarian ulang dan penyesuaian kriteria. Dokumen contoh ini digunakan untuk pengujian alur pencarian sederhana dan lanjutan."
+  },
+  {
+    "id": "demo-09",
+    "title": "Analisis Kinerja Keuangan Usaha Mikro Kecil dan Menengah",
+    "author": "Bagas Firmansyah",
+    "year": 2022,
+    "program": "Manajemen",
+    "type": "Skripsi",
+    "keywords": [
+      "keuangan",
+      "UMKM",
+      "manajemen"
+    ],
+    "abstract": "Contoh kajian kinerja keuangan usaha mikro kecil dan menengah. Data ini hanya berfungsi sebagai variasi koleksi dalam prototipe dan tidak menyajikan data bisnis yang sebenarnya."
+  },
+  {
+    "id": "demo-10",
+    "title": "Pengembangan Media Pembelajaran Interaktif Bahasa Indonesia Berbasis Web",
+    "author": "Intan Permata",
+    "year": 2024,
+    "program": "Pendidikan Bahasa Indonesia",
+    "type": "Skripsi",
+    "keywords": [
+      "pendidikan",
+      "media pembelajaran",
+      "web"
+    ],
+    "abstract": "Contoh rancangan media pembelajaran bahasa Indonesia berbasis web. Metadata dan abstrak fiktif disediakan untuk menguji penyaringan program studi dan tahun pada pencarian lanjutan."
+  },
+  {
+    "id": "demo-11",
+    "title": "Analisis User Experience pada Aplikasi Layanan Administrasi Kampus",
+    "author": "Arif Pratama",
+    "year": 2023,
+    "program": "Informatika",
+    "type": "Tesis",
+    "keywords": [
+      "user experience",
+      "usability",
+      "administrasi",
+      "kampus"
+    ],
+    "abstract": "Contoh analisis pengalaman pengguna layanan administrasi kampus. Konten simulasi ini dapat digunakan untuk mencoba pencarian berdasarkan nama penulis dan jenis karya tesis."
+  },
+  {
+    "id": "demo-12",
+    "title": "Pemanfaatan Energi Surya untuk Sistem Penerangan Lingkungan Kampus",
+    "author": "Reza Maulana",
+    "year": 2025,
+    "program": "Teknik Elektro",
+    "type": "Skripsi",
+    "keywords": [
+      "energi",
+      "surya",
+      "kampus"
+    ],
+    "abstract": "Contoh topik pemanfaatan energi surya untuk penerangan. Karya ini merupakan data fiktif yang menambah variasi program studi pada koleksi pengujian."
+  }
+]

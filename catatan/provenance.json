@@ -1,0 +1,20 @@
+{
+  "experiment": "2 / B",
+  "platform": "Codex",
+  "preparedAt": "2026-11-17T12:22:18.069Z",
+  "baselineTag": "eksperimen-1-v1.1",
+  "baselineCommit": "27d247a2b3099768dba73faafc17fe138db71163",
+  "baselinePrdSha256": "b34c7b54561e1fc572cb655c2aaca311b9110dc049734fa2b5a82b3c35295f88",
+  "prdSha256": "2385bfe02f2f387948521597c05cd7d4b9cd955b39a07492e0e4f1d81d02ad0a",
+  "datasetSha256": "136ae8c47a5799f9156e79921ff858f7335537a45a89b27b8f07a08cac1129da",
+  "productDocuments": [
+    "PRD.md",
+    "UX-SPEC.md",
+    "DESIGN-SYSTEM.md",
+    "INTERACTION-SPEC.md",
+    "ACCEPTANCE-CRITERIA.md",
+    "AGENTS.md"
+  ],
+  "sourceFolder": "https://drive.google.com/drive/folders/1SrW3RBihGHubq57UIHTcY5PsE4WlARDN",
+  "implementation": "Antarmuka baru; data contoh identik dengan baseline. Percakapan berurutan, bukan eksperimen buta."
+}
