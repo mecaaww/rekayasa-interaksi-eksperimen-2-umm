@@ -23,3 +23,19 @@ Platform tetap Codex. Pengerjaan dilakukan berurutan dalam chat yang sama; agen 
 - Tulis antarmuka baru dari spesifikasi; hanya dataset disamakan dengan A.
 - Perjelas state draft/dipakai, chip aktif, pemulihan hasil kosong, loading/error, keyboard, dan kontras.
 - Gunakan uji otomatis dan screenshot untuk verifikasi teknis; tidak mengisi hasil responden.
+
+## Tahap 1 Implementasi
+
+Enam dokumen disimpan pada commit aac6293ba1bf326a6bb0367607b6849b6e5c5326. Implementasi awal berada pada b1c178f599e83e72da744e2bd8da6dda98f5bc63. Antarmuka baru terdiri atas model data/pencarian, komponen UI, halaman dan pengendali state. Dataset A disalin sebagai data JSON; kode aplikasi A tidak disalin. Advanced Search memiliki pratinjau draft, validasi dan Batal; hasil memiliki chip yang dapat dihapus satu per satu. Label Advanced Search dan DM Sans tetap digunakan.
+
+## Tahap 2 Pemeriksaan dan revisi harness
+
+Dua belas unit test lulus. Browser pertama berhenti di pemeriksaan fokus T16 karena perpindahan hash mempertahankan posisi fokus. Reload ditambahkan pada awal skenario keyboard agar kondisi awal sesuai kunjungan baru. Seluruh 19 skenario kemudian lulus. Ini satu koreksi harness, bukan perbaikan fungsi aplikasi.
+
+Posisi awal screenshot distandarkan ke atas setelah ditemukan artefak tangkapan full-page pada elemen fixed/sticky saat halaman tergulir. Suite browser diulang dan kembali lulus. Inspeksi screenshot meliputi desktop, tablet, ponsel dan kondisi kesalahan. Tidak ada revisi kode aplikasi sesudah commit implementasi awal pada cakupan ini.
+
+## Tahap 3 Kelanjutan dan kontrol
+
+Pengguna memberi arahan “lnjut”. Pemeriksaan kontrol setelah kelanjutan membuktikan 12 data identik dan 16.800 kombinasi pencarian berurutan sama dengan A. Sebanyak 22 pasangan warna memenuhi target. Penyusunan laporan dan panduan responden tidak mengisi hasil responden; U01–U04 tetap Not Tested.
+
+Repository privat terpisah dibuat untuk B. Enam spesifikasi, kode, tes, bukti dan laporan disiapkan untuk tag eksperimen-2-v1, arsip lokal, serta aplikasi privat melalui Sites. Folder, commit dan tag A tidak diubah. Status publikasi akhir disampaikan terpisah setelah layanan hosting mengonfirmasi hasil.

@@ -1,0 +1,81 @@
+{
+  "checkedAt": "2026-11-17T12:30:14.055Z",
+  "results": [
+    {
+      "id": "T01",
+      "status": "Pass",
+      "evidence": "Pencarian awal menghasilkan empat karya."
+    },
+    {
+      "id": "T02",
+      "status": "Pass",
+      "evidence": "Pencarian ulang memakai Enter dan mempertahankan filter."
+    },
+    {
+      "id": "T03",
+      "status": "Pass",
+      "evidence": "Tujuh kolom berlabel, petunjuk permanen, dan fokus tidak hilang saat mengisi."
+    },
+    {
+      "id": "T04",
+      "status": "Pass",
+      "evidence": "Pratinjau 1, URL tetap sampai Terapkan, lalu hasil demo-08."
+    },
+    {
+      "id": "T05",
+      "status": "Pass",
+      "evidence": "Batal membuang draft dan kembali ke pencarian semula."
+    },
+    {
+      "id": "T06",
+      "status": "Pass",
+      "evidence": "Kosongkan isian hanya mengubah draft, pratinjau menjadi 12."
+    },
+    {
+      "id": "T07",
+      "status": "Pass",
+      "evidence": "Rentang terbalik/nonangka ditolak; isian lain dan fokus benar."
+    },
+    {
+      "id": "T08",
+      "status": "Pass",
+      "evidence": "Hapus satu chip memperbarui URL dan menjaga kata kunci serta fokus."
+    },
+    {
+      "id": "T09",
+      "status": "Pass",
+      "evidence": "Hapus filter mempertahankan q; Reset mengosongkan semuanya."
+    },
+    {
+      "id": "T10",
+      "status": "Pass",
+      "evidence": "Detail cocok dan kembali mempertahankan kriteria."
+    },
+    {
+      "id": "T11",
+      "status": "Pass",
+      "evidence": "Reload, Back, dan Forward mengikuti state URL."
+    },
+    {
+      "id": "T12",
+      "status": "Pass",
+      "evidence": "Hasil kosong tetap menunjukkan konteks dan tindakan pemulihan."
+    },
+    {
+      "id": "T13",
+      "status": "Pass",
+      "evidence": "Fetch gagal menampilkan error; retry mempertahankan pencarian."
+    },
+    {
+      "id": "T14",
+      "status": "Pass",
+      "evidence": "Masukan HTML di-escape dan tidak menjadi elemen aktif."
+    },
+    {
+      "id": "T15",
+      "status": "Pass",
+      "evidence": "Empat halaman pada 1440, 768, 390, dan 320px tanpa overflow."
+    }
+  ],
+  "error": "Expected values to be strictly equal:\n\nfalse !== true\n"
+}

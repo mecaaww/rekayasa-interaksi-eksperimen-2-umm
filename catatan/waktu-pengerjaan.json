@@ -1,0 +1,12 @@
+{
+  "timezone": "Asia/Jakarta",
+  "documentSnapshotAt": "2026-11-17T12:22:18.069Z",
+  "implementationCommittedAt": "2026-11-17T19:28:12+07:00",
+  "firstBrowserPassAt": "2026-11-17T12:33:48.734Z",
+  "secondsFromDocumentSnapshotToFirstBrowserPass": 690.665,
+  "latestBrowserPassAt": "2026-11-17T16:07:44.636Z",
+  "baselineControlCheckedAt": "2026-11-17T16:06:44.358Z",
+  "reportPreparedAt": "2026-11-17T16:11:31.635Z",
+  "activeWorkSeconds": null,
+  "note": "Interval awal 11 menit 31 detik dimulai setelah enam dokumen tersimpan, sehingga tidak mencakup riset dan penyusunan dokumen awal. Pekerjaan pengemasan dilanjutkan setelah jeda; timestamp terbaru mencakup jeda dan bukan durasi kerja aktif. Publikasi dan pengemasan tidak digunakan untuk klaim perbandingan kecepatan A/B."
+}

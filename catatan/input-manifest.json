@@ -1,0 +1,37 @@
+{
+  "documentCommit": "aac6293ba1bf326a6bb0367607b6849b6e5c5326",
+  "implementationCommit": "b1c178f599e83e72da744e2bd8da6dda98f5bc63",
+  "hashMethod": "SHA-256 over UTF-8 text after CRLF to LF normalization",
+  "documents": [
+    {
+      "name": "PRD.md",
+      "sha256LF": "2385bfe02f2f387948521597c05cd7d4b9cd955b39a07492e0e4f1d81d02ad0a",
+      "unchangedSinceDocumentCommit": true
+    },
+    {
+      "name": "UX-SPEC.md",
+      "sha256LF": "9aa3d55b6472fd548c133ca4c10a591b5abb283a544ad18a6dfc92a7e317f06b",
+      "unchangedSinceDocumentCommit": true
+    },
+    {
+      "name": "DESIGN-SYSTEM.md",
+      "sha256LF": "8a4644d99c1a15977a1e58ba63434bb05ea7eef5145f9e64971c8999f6c6050b",
+      "unchangedSinceDocumentCommit": true
+    },
+    {
+      "name": "INTERACTION-SPEC.md",
+      "sha256LF": "7cca4478001fa3ea43e503f4591554093a1c8e4c5469e9d85b1cfcad69ce0993",
+      "unchangedSinceDocumentCommit": true
+    },
+    {
+      "name": "ACCEPTANCE-CRITERIA.md",
+      "sha256LF": "2fcb99e840020c40905d7ccd05bc2ddd7fe6e5c9cdcff72c00ae301a39cfd1a9",
+      "unchangedSinceDocumentCommit": true
+    },
+    {
+      "name": "AGENTS.md",
+      "sha256LF": "b84ec6ec9175957a3cf09564031db2e07bdc5c23ab8ecf4180cf073d4b117201",
+      "unchangedSinceDocumentCommit": true
+    }
+  ]
+}

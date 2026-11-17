@@ -1,0 +1,40 @@
+{
+  "checkedAt": "2026-11-17T16:06:44.358Z",
+  "criterion": "T20",
+  "status": "Pass",
+  "baselineCommit": "27d247a2b3099768dba73faafc17fe138db71163",
+  "records": 12,
+  "cases": 16800,
+  "dataIdentical": true,
+  "resultOrderIdentical": true,
+  "queries": [
+    "",
+    "usability",
+    "USABILITY",
+    "  Sistem   Informasi  ",
+    "litérasi",
+    "machine learning",
+    "Nadia",
+    "anlisis",
+    "<img src=x>",
+    "pendidikan"
+  ],
+  "years": [
+    {},
+    {
+      "yearFrom": "2023",
+      "yearTo": "2025"
+    },
+    {
+      "yearFrom": "2024",
+      "yearTo": "2024"
+    },
+    {
+      "yearTo": "2023"
+    },
+    {
+      "yearFrom": "2025"
+    }
+  ],
+  "note": "Membandingkan hasil dan urutan pada kombinasi isian valid. B memberi pesan khusus untuk opsi URL tidak sah; perilaku pesan tersebut tidak disamakan dengan A."
+}

@@ -1,0 +1,103 @@
+{
+  "checkedAt": "2026-11-17T16:07:44.636Z",
+  "browser": "157.0.8103.51",
+  "results": [
+    {
+      "id": "T01",
+      "status": "Pass",
+      "evidence": "Pencarian awal menghasilkan empat karya."
+    },
+    {
+      "id": "T02",
+      "status": "Pass",
+      "evidence": "Pencarian ulang memakai Enter dan mempertahankan filter."
+    },
+    {
+      "id": "T03",
+      "status": "Pass",
+      "evidence": "Tujuh kolom berlabel, petunjuk permanen, dan fokus tidak hilang saat mengisi."
+    },
+    {
+      "id": "T04",
+      "status": "Pass",
+      "evidence": "Pratinjau 1, URL tetap sampai Terapkan, lalu hasil demo-08."
+    },
+    {
+      "id": "T05",
+      "status": "Pass",
+      "evidence": "Batal membuang draft dan kembali ke pencarian semula."
+    },
+    {
+      "id": "T06",
+      "status": "Pass",
+      "evidence": "Kosongkan isian hanya mengubah draft, pratinjau menjadi 12."
+    },
+    {
+      "id": "T07",
+      "status": "Pass",
+      "evidence": "Rentang terbalik/nonangka ditolak; isian lain dan fokus benar."
+    },
+    {
+      "id": "T08",
+      "status": "Pass",
+      "evidence": "Hapus satu chip memperbarui URL dan menjaga kata kunci serta fokus."
+    },
+    {
+      "id": "T09",
+      "status": "Pass",
+      "evidence": "Hapus filter mempertahankan q; Reset mengosongkan semuanya."
+    },
+    {
+      "id": "T10",
+      "status": "Pass",
+      "evidence": "Detail cocok dan kembali mempertahankan kriteria."
+    },
+    {
+      "id": "T11",
+      "status": "Pass",
+      "evidence": "Reload, Back, dan Forward mengikuti state URL."
+    },
+    {
+      "id": "T12",
+      "status": "Pass",
+      "evidence": "Hasil kosong tetap menunjukkan konteks dan tindakan pemulihan."
+    },
+    {
+      "id": "T13",
+      "status": "Pass",
+      "evidence": "Fetch gagal menampilkan error; retry mempertahankan pencarian."
+    },
+    {
+      "id": "T14",
+      "status": "Pass",
+      "evidence": "Masukan HTML di-escape dan tidak menjadi elemen aktif."
+    },
+    {
+      "id": "T15",
+      "status": "Pass",
+      "evidence": "Empat halaman pada 1440, 768, 390, dan 320px tanpa overflow."
+    },
+    {
+      "id": "T16",
+      "status": "Pass",
+      "evidence": "Skip link, keyboard Enter, outline fokus, label dan live status berfungsi."
+    },
+    {
+      "id": "T17",
+      "status": "Pass",
+      "evidence": "DM Sans, label Advanced Search, dan token marun konsisten pada empat halaman."
+    },
+    {
+      "id": "T18",
+      "status": "Pass",
+      "evidence": "Kriteria URL tidak sah terlihat dan bisa diperbaiki."
+    },
+    {
+      "id": "T19",
+      "status": "Pass",
+      "evidence": "Rute dan ID tidak tersedia memiliki pesan dan jalan kembali."
+    }
+  ],
+  "runtimeErrors": [],
+  "pass": 19
+}
