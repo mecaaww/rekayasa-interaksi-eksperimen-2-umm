@@ -2,9 +2,9 @@
 
 ## Pencarian UMM Institutional Repository
 
-Versi 1.0 · Eksperimen 2 · 17 November 2026
+Versi 1.1 · Eksperimen 2 · 6 Desember 2026
 
-Dokumen ini merinci pengalaman untuk enam kebutuhan PRD. Struktur diadaptasi dari contoh dosen; seluruh isi produk mengikuti repository UMM. Label fitur adalah **Advanced Search** dan font adalah **DM Sans** sesuai arahan pengguna.
+Dokumen ini merinci pengalaman untuk kebutuhan pencarian repository UMM pada PRD. Revisi 1.1 menambahkan Dashboard untuk UX07. Label fitur adalah **Advanced Search** dan font adalah **DM Sans** sesuai arahan pengguna.
 
 ## Tujuan dan dasar pengguna
 
@@ -19,6 +19,7 @@ Ini penjabaran desain dari PRD, bukan temuan wawancara baru. Sasaran: pengguna m
 ## Struktur informasi
 
 - Beranda `#/`: mulai pencarian dan jelajahi koleksi.
+- Dashboard `#/dashboard`: lihat ringkasan, buka hasil per jenis karya, atau akses dokumentasi eksperimen.
 - Hasil `#/hasil`: cari ulang, lihat konteks, ubah/hapus kriteria, buka karya.
 - Advanced Search `#/advanced`: susun kriteria lalu terapkan atau batalkan.
 - Detail `#/karya/:id`: baca metadata dan abstrak, kembali ke hasil yang sama.
@@ -30,6 +31,12 @@ Navigasi utama menampilkan Beranda, Koleksi, Advanced Search. Menu aktif mempuny
 ### Beranda
 
 Judul menjelaskan tujuan pencarian referensi. Form berlabel Kata kunci, petunjuk permanen dengan contoh, tombol Cari, serta akses Advanced Search. Tautan contoh kata kunci diberi judul **Coba kata kunci**, bukan klaim tren. Kartu kategori mencari pada program studi yang dipilih. Penanda data contoh tampil jelas.
+
+### Dashboard
+
+Tampilkan judul Dashboard dan konteks Eksperimen 2. Setelah judul, sediakan akses ke semua koleksi dan Advanced Search. Ringkasan menampilkan jumlah karya contoh, jumlah program studi, serta rentang tahun. Bagian Koleksi per jenis menampilkan jumlah dan tautan hasil masing-masing jenis.
+
+Kelompok Dokumen masukan menjelaskan peran keenam dokumen dan memberi tautan GitHub yang bisa dibaca. Tempatkan Change log dan Hasil pengujian setelah keenam dokumen. Di ponsel, susun panel koleksi lalu panel dokumen secara vertikal. Nama file panjang dapat pindah baris.
 
 ### Hasil
 

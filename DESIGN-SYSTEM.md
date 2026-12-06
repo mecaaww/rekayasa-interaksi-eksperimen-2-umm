@@ -2,7 +2,7 @@
 
 ## Pencarian UMM Institutional Repository
 
-Versi 1.0 · Eksperimen 2
+Versi 1.1 · Eksperimen 2
 
 Arah visual: portal akademik yang tenang, mudah dipindai, dan menonjolkan pencarian. Gunakan marun dan netral hangat agar identitas tetap sejalan dengan Eksperimen 1. Ketentuan pengguna **DM Sans** mengungguli font Inter pada contoh dosen.
 
@@ -57,3 +57,9 @@ Radius: kontrol 8px, panel 12px, chip 8px. Bayangan ringan hanya pada panel besa
 ## Aturan aksesibilitas visual
 
 Outline fokus 3px dengan offset 3px. Pengguna keyboard dapat mengenali fokus. Animasi hanya transisi 120ms dan dinonaktifkan melalui prefers-reduced-motion. Elemen sticky tidak menutupi fokus; nonaktifkan sticky pencarian di ponsel. Teks dan tombol harus tetap terbaca saat zoom/layar sempit.
+
+## Dashboard
+
+Header Dashboard menggunakan latar `--canvas` dan H1 halaman. Ringkasan memakai kartu putih dengan label 14px dan nilai 28px atau lebih besar. Gunakan panel berbatas untuk daftar jenis karya dan kartu dokumen. Judul kartu dokumen memakai teks 14px ke atas, uraian singkat 14px, serta border dan radius yang sama antar kartu.
+
+Tautan internal dan eksternal memiliki target minimal 44px dan fokus yang terlihat. Susun kartu dokumen dua kolom bila ruang cukup, lalu satu kolom di ponsel. Nama file boleh dipatahkan jika melebihi lebar kartu.

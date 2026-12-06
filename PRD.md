@@ -2,11 +2,11 @@
 
 Perbaikan Pencarian UMM Institutional Repository
 
-**Versi:** kebutuhan produk 1.1, dokumentasi B 1.0
+**Versi:** kebutuhan produk 1.2, dokumentasi B 1.1
 
 **Eksperimen:** 2 / B, dokumentasi lengkap
 
-**Tanggal revisi:** 17 November 2026
+**Tanggal revisi:** 6 Desember 2026
 
 ## Tujuan dan pengguna
 
@@ -96,6 +96,16 @@ WS 3 User dan Stakeholder, WS 5 User Interview versi revisi, WS 6 Empathy Map da
 
 **Kriteria penerimaan.** Pengguna dapat memilih tindakan yang sesuai skenario pada halaman hasil tanpa mencoba menu yang tidak terkait atau meminta arahan.
 
+### UX07 Dashboard
+
+**Prioritas.** P2, ditambahkan atas permintaan pengguna setelah rilis awal.
+
+**Kebutuhan pengguna.** Pengguna ingin melihat ringkasan koleksi dan membuka dokumentasi eksperimen dari satu halaman.
+
+**Fungsi yang diusulkan.** Menu **Dashboard** membuka halaman dengan jumlah karya contoh, jumlah program studi, rentang tahun, dan jumlah karya per jenis. Jenis karya dapat dipilih untuk membuka hasil dengan filter yang sesuai. Sediakan akses ke Koleksi, Advanced Search, dan keenam dokumen masukan Eksperimen 2 versi berjalan di GitHub. Tautan Change log dan Hasil pengujian berada di area riwayat pengerjaan.
+
+**Kriteria penerimaan.** Ringkasan sesuai dengan data contoh, navigasi dan tautan dokumen dapat dipakai dengan keyboard, serta tampilan terbaca pada lebar 320 px. Bagian dokumen masukan menampilkan enam dokumen.
+
 ## Ketentuan label dan font
 
 Bagian pencarian dengan kriteria tambahan menggunakan label **Advanced Search** pada navigasi, tautan, tombol akses, breadcrumb, dan judul bagiannya. Label ini menggantikan Pencarian lanjutan. Tindakan **Cari**, **Terapkan pencarian**, **Ubah kriteria**, dan **Lihat detail** tetap memakai istilah tersebut.
@@ -104,6 +114,6 @@ Seluruh teks antarmuka menggunakan **DM Sans**, termasuk judul beranda, judul ba
 
 ## Batas implementasi eksperimen
 
-Hasil berupa prototipe web untuk mencoba halaman awal, hasil pencarian, Advanced Search, dan detail karya. Koleksi prototipe menggunakan data contoh yang diberi penanda; tidak mengklaim terhubung dengan database UMM atau menyediakan berkas karya asli.
+Hasil berupa prototipe web dengan beranda, Dashboard, hasil pencarian, Advanced Search, dan detail karya. Koleksi menggunakan data contoh yang diberi penanda.
 
-Kebutuhan produk, prioritas UX01–UX06, label Advanced Search, font DM Sans, serta cakupan prototipe sama dengan baseline Eksperimen 1 versi 1.1. Pada Eksperimen 2, kebutuhan ini diperinci oleh UX-SPEC.md, DESIGN-SYSTEM.md, INTERACTION-SPEC.md, ACCEPTANCE-CRITERIA.md, dan AGENTS.md. Perubahan metadata dokumen tidak menambahkan sasaran produk baru.
+Rilis pembanding pada tag `eksperimen-2-v1` memakai kebutuhan UX01–UX06 yang sama dengan Eksperimen 1 versi 1.1. UX07 berlaku mulai revisi ini. Kebutuhan di Eksperimen 2 diperinci oleh UX-SPEC.md, DESIGN-SYSTEM.md, INTERACTION-SPEC.md, ACCEPTANCE-CRITERIA.md, dan AGENTS.md.

@@ -2,13 +2,13 @@
 
 ## Pencarian UMM Institutional Repository
 
-Versi 1.0 · Eksperimen 2
+Versi 1.1 · Eksperimen 2
 
 Kriteria berikut ditetapkan sebelum implementasi. Status pelaksanaan disimpan terpisah pada catatan/HASIL-EKSPERIMEN.md. Pass memerlukan bukti; kriteria uji responden tidak boleh diluluskan melalui pengujian teknis saja.
 
 ## Kriteria teknis
 
-Seluruh kriteria T01–T20 adalah Must Have untuk rilis prototipe. Gunakan automated browser test dan inspeksi visual untuk layout; unit test untuk pencocokan/validasi.
+Kriteria T01–T20 memeriksa alur pencarian. T21–T23 memeriksa Dashboard pada revisi ini. Gunakan pengujian browser dan inspeksi visual untuk tata letak serta unit test untuk pencocokan dan validasi.
 
 | ID | PRD | Given / When | Then |
 | --- | --- | --- | --- |
@@ -32,6 +32,9 @@ Seluruh kriteria T01–T20 adalah Must Have untuk rilis prototipe. Gunakan autom
 | T18 | UX04 | URL berisi tahun atau nilai select tidak sah | Error dapat diperbaiki melalui form; tidak mengklaim hasil valid |
 | T19 | UX06 | Buka ID atau halaman yang tidak tersedia | Pesan tidak ditemukan dan jalan kembali berfungsi |
 | T20 | UX01–UX06 | Bandingkan dataset dan logika baseline | 12 data identik; normalisasi, AND, rentang inklusif dan urutan tidak berubah |
+| T21 | UX07 | Pilih Dashboard dari navigasi dan muat ulang URL | Dashboard muncul, menu aktif, dan enam dokumen masukan cocok dengan repo Eksperimen 2 |
+| T22 | UX07 | Periksa ringkasan dan pilih satu jenis karya | Jumlah, program, dan rentang sesuai data. Hasil memakai jenis karya yang dipilih |
+| T23 | UX07 | Periksa Dashboard dengan keyboard di desktop dan di layar 320px | Fokus terlihat, tautan dapat dipakai, dan halaman tidak melampaui lebar layar |
 
 ## Kriteria uji responden
 

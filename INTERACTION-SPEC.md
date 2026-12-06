@@ -2,7 +2,7 @@
 
 ## Pencarian UMM Institutional Repository
 
-Versi 1.0 · Eksperimen 2
+Versi 1.1 · Eksperimen 2
 
 Referensi: PRD.md, UX-SPEC.md, DESIGN-SYSTEM.md.
 
@@ -51,3 +51,9 @@ Tampilkan “Belum ada hasil yang sesuai”, konteks saat ini, saran periksa eja
 Setiap halaman memiliki satu H1 dan fokus konten utama setelah perubahan rute. Pengumuman aria-live memberi jumlah hasil atau nama halaman. Aksi hapus chip memulihkan fokus ke kriteria berikutnya atau judul hasil agar keyboard tidak kehilangan posisi. Seluruh fungsi dapat dipakai dengan Tab dan Enter; tombol native mendukung Space.
 
 Header menu aktif mengikuti halaman. Kolom pencarian tetap berlabel Kata kunci. URL internal tidak memakai tab baru. Halaman/rute atau ID karya yang tidak ada menampilkan pesan dan tautan pulang, bukan halaman kosong.
+
+## Dashboard
+
+Menu Dashboard membuka `#/dashboard`, menandai menu aktif, dan memakai aturan fokus halaman yang sama. Hitung ringkasan dari dataset yang telah dimuat. Saat koleksi kosong, jumlah bernilai nol dan rentang tahun menampilkan “Belum ada”. State memuat dan gagal memuat mengikuti aturan yang sama dengan halaman lain.
+
+Tautan jenis karya membuka `#/hasil` dengan satu kriteria `type` yang dipilih. Akses ke semua koleksi dan Advanced Search memulai pencarian dengan kriteria kosong. Kembali dan refresh membaca rute dari URL. Tautan keenam dokumen, Change log, dan hasil pengujian mengarah ke file versi berjalan di repo GitHub Eksperimen 2.
