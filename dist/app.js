@@ -1,5 +1,6 @@
 import { clean,parse,href,validate,search,validDataset } from './core/model.js';
 import { home,results,advanced,detail,notFound,preview,loading,loadError } from './ui/pages.js';
+import { dashboard } from './ui/dashboard.js';
 
 const main=document.getElementById('main');
 const status=document.getElementById('status');
@@ -24,12 +25,25 @@ function updateDraft() {
   document.getElementById('preview').innerHTML=preview(records,value);
   if(attempted)showErrors(validate(value,records));
 }
+function pageContent(route, criteria) {
+  if (state === 'loading') return loading();
+  if (state === 'error') return loadError();
+  switch (route) {
+    case '/': return home(records);
+    case '/dashboard': return dashboard(records);
+    case '/hasil': return results(records, criteria);
+    case '/advanced': return advanced(records, criteria);
+    default: return route.startsWith('/karya/')
+      ? detail(records, route.slice(7), criteria)
+      : notFound(criteria);
+  }
+}
 function render(moveFocus=false) {
   const {route,criteria}=parse(location.hash);
-  document.getElementById('nav-advanced').href=href('/advanced',criteria);
-  const nav=route==='/'?'home':route==='/advanced'?'advanced':'results';
+  document.getElementById('nav-advanced').href=href('/advanced',route==='/dashboard' ? {} : criteria);
+  const nav = { '/': 'home', '/dashboard': 'dashboard', '/advanced': 'advanced' }[route] || 'results';
   document.querySelectorAll('[data-page]').forEach(a=>{if(a.dataset.page===nav)a.setAttribute('aria-current','page');else a.removeAttribute('aria-current');});
-  main.innerHTML=state==='loading'?loading():state==='error'?loadError():route==='/'?home(records):route==='/hasil'?results(records,criteria):route==='/advanced'?advanced(records,criteria):route.startsWith('/karya/')?detail(records,route.slice(7),criteria):notFound(criteria);
+  main.innerHTML = pageContent(route, criteria);
   attempted=false;
   if(state==='ready'&&route==='/advanced'&&Object.keys(validate(criteria,records)).length) {attempted=true;showErrors(validate(criteria,records));}
   const heading=main.querySelector('h1')?.textContent||'Repository';

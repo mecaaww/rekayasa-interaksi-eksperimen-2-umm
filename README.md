@@ -1,15 +1,16 @@
 # Eksperimen 2 · Advanced Search Repository UMM
 
-Prototipe Eksperimen B dibuat dari enam dokumen untuk kebutuhan pencarian UMM Institutional Repository. Label **Advanced Search** dan font **DM Sans** mengikuti revisi pengguna. Empat halaman tersedia: beranda, hasil pencarian, Advanced Search, dan detail karya.
+Prototipe Eksperimen B dibuat dari enam dokumen untuk kebutuhan pencarian UMM Institutional Repository. Halamannya mencakup beranda, Dashboard, hasil pencarian, Advanced Search, dan detail karya. Seluruh halaman memakai DM Sans.
 
 - [Aplikasi privat](https://marsya-repository-umm-eksperimen-2.teal-pony-8760.chatgpt.site)
-- [Repository GitHub privat](https://github.com/mecaaww/rekayasa-interaksi-eksperimen-2-umm)
+- [Dashboard di demo](https://marsya-repository-umm-eksperimen-2.teal-pony-8760.chatgpt.site/#/dashboard)
+- [Repository GitHub](https://github.com/mecaaww/rekayasa-interaksi-eksperimen-2-umm)
 - [Hasil pengujian](catatan/HASIL-EKSPERIMEN.md)
 - [Perbandingan teramati A/B](catatan/PERBANDINGAN-A-B.md)
 - [Prompt dan iterasi](catatan/PROMPT-DAN-ITERASI.md)
 - [Panduan uji responden](catatan/PANDUAN-UJI-RESPONDEN.md)
 
-Aplikasi dan repository menggunakan akses privat. Tautan aplikasi memerlukan akses akun pemilik. Paket lokal dapat dipakai tanpa akses hosting.
+Repository GitHub dapat dibuka publik. Tautan demo memerlukan akses hosting. Aplikasi juga bisa dijalankan secara lokal.
 
 ## Enam dokumen input
 
@@ -17,7 +18,7 @@ Semua dokumen ditetapkan dalam commit dokumentasi sebelum kode aplikasi ditulis.
 
 | Dokumen | Isi |
 | --- | --- |
-| [PRD.md](PRD.md) | Enam kebutuhan UX01–UX06 dari WS 8, sasaran dan batas produk |
+| [PRD.md](PRD.md) | Kebutuhan UX01–UX06 dari WS 8 dan tambahan Dashboard pada UX07 |
 | [UX-SPEC.md](UX-SPEC.md) | Struktur halaman, alur dan konteks pengguna |
 | [DESIGN-SYSTEM.md](DESIGN-SYSTEM.md) | DM Sans, token warna, spasi, komponen dan responsivitas |
 | [INTERACTION-SPEC.md](INTERACTION-SPEC.md) | Perilaku draft, penerapan, URL, validasi dan pemulihan |
@@ -25,6 +26,8 @@ Semua dokumen ditetapkan dalam commit dokumentasi sebelum kode aplikasi ditulis.
 | [AGENTS.md](AGENTS.md) | Instruksi implementasi, pengujian dan pencatatan eksperimen |
 
 ## Mencoba aplikasi
+
+Buka **Dashboard** untuk melihat ringkasan koleksi dan memilih hasil per jenis karya. Panel **Dokumen masukan** memuat keenam spesifikasi yang dipakai dalam Eksperimen 2. Change log dan Hasil pengujian ada di bagian bawah panel.
 
 1. Cari **usability** dari beranda: muncul empat karya.
 2. Ubah kata kunci menjadi **machine learning** dari halaman hasil: muncul satu karya.
@@ -71,7 +74,7 @@ Pemeriksaan kontrol terhadap Eksperimen 1:
 node tests/baseline-parity.mjs
 ```
 
-Perintah terakhir membutuhkan folder eksperimen-1-repository-umm di sebelah folder ini, pada tag eksperimen-1-v1.1. BASELINE_ROOT dapat menentukan lokasi lain.
+Perintah terakhir membaca commit pembanding `eksperimen-1-v1.1` dari repositori eksperimen-1-repository-umm di sebelah folder ini. BASELINE_ROOT dapat menentukan lokasi repositori A lain.
 
 ## Struktur dan batas
 

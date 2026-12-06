@@ -76,3 +76,9 @@ Gunakan [panduan uji](PANDUAN-UJI-RESPONDEN.md) untuk pengumpulan data berikutny
 Lihat [waktu-pengerjaan.json](waktu-pengerjaan.json). Dari snapshot dokumen ke browser pertama yang lulus sekitar 11 menit 31 detik. Riset dan penyusunan dokumen sebelum snapshot tidak termasuk. Setelah itu ada jeda sebelum kelanjutan verifikasi/pengemasan. Durasi kerja aktif keseluruhan tidak dapat dihitung secara andal; jangan memakai selisih timestamp sebagai klaim B lebih cepat.
 
 Hasil teknis menunjukkan implementasi dapat dijalankan dan perilaku yang ditetapkan dapat direproduksi. Belum ada koneksi ke layanan UMM, berkas karya asli, pengujian beban, audit keamanan penuh atau uji responden. Perbandingan dengan A dijelaskan pada [PERBANDINGAN-A-B.md](PERBANDINGAN-A-B.md).
+
+## Pemeriksaan Dashboard versi 1.1
+
+Pada 6 Desember 2026, 12 tes logika dan 22 pemeriksaan browser lulus. T21 memverifikasi menu Dashboard, muat ulang, dan enam tautan dokumen. T22 memverifikasi 12 karya dari 6 program studi, rentang 2022–2025, dan 3 hasil untuk jenis Artikel. T23 memeriksa fokus keyboard dan tampilan pada 1440, 768, 390, serta 320 px. Pemeriksaan T20 kembali menemukan hasil dan urutan yang sama pada 16.800 kombinasi dengan rilis pembanding A.
+
+[Hasil browser](bukti/dashboard/hasil-browser.json) · [Kontrol baseline](bukti/dashboard/kontrol-baseline.json) · [Dashboard desktop](bukti/dashboard/dashboard-desktop.png) · [Dashboard ponsel 320 px](bukti/dashboard/dashboard-320.png)

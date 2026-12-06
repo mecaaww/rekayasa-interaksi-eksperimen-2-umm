@@ -39,3 +39,11 @@ Posisi awal screenshot distandarkan ke atas setelah ditemukan artefak tangkapan 
 Pengguna memberi arahan “lnjut”. Pemeriksaan kontrol setelah kelanjutan membuktikan 12 data identik dan 16.800 kombinasi pencarian berurutan sama dengan A. Sebanyak 22 pasangan warna memenuhi target. Penyusunan laporan dan panduan responden tidak mengisi hasil responden; U01–U04 tetap Not Tested.
 
 Repository privat terpisah dibuat untuk B. Enam spesifikasi, kode, tes, bukti dan laporan disiapkan untuk tag eksperimen-2-v1, arsip lokal, serta aplikasi privat melalui Sites. Folder, commit dan tag A tidak diubah. Status publikasi akhir disampaikan terpisah setelah layanan hosting mengonfirmasi hasil.
+
+## Tahap 4 Dashboard · 6 Desember 2026
+
+Pengguna meminta Dashboard di kedua eksperimen dan tampilan dokumen sesuai metode masing-masing. Dokumen masukan ditinjau dan revisinya disimpan pada commit `4266aec` sebelum kode Dashboard dibuat. Eksperimen 2 menampilkan keenam dokumen masukan beserta fungsi singkatnya.
+
+Dashboard menampilkan jumlah karya, program studi, rentang tahun, dan distribusi jenis. Tautan jenis karya memakai filter yang sudah tersedia. Pemeriksaan browser sempat membaca daftar lama sebelum perpindahan rute selesai. Tes diperbaiki agar menunggu daftar baru, lalu seluruh skenario lulus.
+
+Pemeriksaan kesetaraan membaca commit A versi 1.1 langsung dari Git agar hasilnya dapat diulang saat cabang utama A berkembang. Tag `eksperimen-2-v1` menyimpan rilis pembanding. Bukti revisi Dashboard ada di [bukti/dashboard](bukti/dashboard).

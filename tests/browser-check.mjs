@@ -6,7 +6,7 @@ const {chromium}=await import(pathToFileURL(process.env.PLAYWRIGHT_ENTRY||path.r
 const browser=await chromium.launch({headless:true,...(process.env.BROWSER_EXECUTABLE?{executablePath:process.env.BROWSER_EXECUTABLE}:{})});
 const page=await browser.newPage({viewport:{width:1440,height:1000}});
 const base=process.env.BASE_URL||'http://127.0.0.1:4174/';
-const out=path.resolve('catatan/bukti');await fs.mkdir(out,{recursive:true});
+const out=path.resolve(process.env.BROWSER_EVIDENCE_DIR || 'catatan/bukti');await fs.mkdir(out,{recursive:true});
 const results=[],runtimeErrors=[];
 page.on('pageerror',error=>runtimeErrors.push(error.message));
 const pass=(id,note)=>{results.push({id,status:'Pass',evidence:note});console.log('PASS '+id+' '+note);};
@@ -16,7 +16,10 @@ const shot=async name=>{
   await page.evaluate(()=>window.scrollTo(0,0));
   return page.screenshot({path:path.join(out,name+'.png'),fullPage:true});
 };
-const count=async n=>{assert.equal(await page.locator('.record-card').count(),n);};
+const count = async expected => {
+  await page.waitForFunction(number => document.querySelectorAll('.record-card').length === number, expected);
+  assert.equal(await page.locator('.record-card').count(), expected);
+};
 const applied='#/hasil?author=Nadia&yearFrom=2024&yearTo=2024&program=Informatika&type=Artikel';
 try {
   await go('#/');await shot('01-beranda-desktop');
@@ -114,12 +117,54 @@ try {
   assert.equal(await page.locator('#yearFrom').getAttribute('aria-invalid'),'true');
   assert.equal(await page.locator('#program').getAttribute('aria-invalid'),'true');
   await page.locator('#yearFrom').fill('2024');await page.locator('#program').selectOption('Informatika');
-  await page.getByRole('button',{name:'Terapkan pencarian'}).click();assert.ok(await page.locator('.record-card').count()>0);
+  await page.getByRole('button',{name:'Terapkan pencarian'}).click();
+  await page.locator('.record-card').first().waitFor();
   pass('T18','Kriteria URL tidak sah terlihat dan bisa diperbaiki.');
   await go('#/karya/tidak-ada?q=usability');assert.ok(await page.getByRole('heading',{name:'Karya tidak ditemukan'}).isVisible());
   await page.getByRole('link',{name:'Kembali ke hasil',exact:true}).click();await count(4);
   await go('#/tidak-ada');assert.ok(await page.getByRole('heading',{name:'Halaman tidak ditemukan'}).isVisible());
   pass('T19','Rute dan ID tidak tersedia memiliki pesan dan jalan kembali.');
+  await go('#/');
+  const dashboardNav = page.getByRole('navigation', {name:'Navigasi utama'}).getByRole('link', {name:'Dashboard',exact:true});
+  await dashboardNav.focus();
+  await page.keyboard.press('Enter');
+  const dashboardHeading = page.getByRole('heading', {name:'Dashboard',exact:true});
+  await dashboardHeading.waitFor();
+  assert.equal(await dashboardNav.getAttribute('aria-current'),'page');
+  await page.reload({waitUntil:'networkidle'});
+  await dashboardHeading.waitFor();
+  const docs = await page.locator('.dashboard-docs a').evaluateAll(links => links.map(a => a.href));
+  const repositoryFiles = 'https://github.com/mecaaww/rekayasa-interaksi-eksperimen-2-umm/blob/main/';
+  assert.deepEqual(docs, ['PRD.md','UX-SPEC.md','DESIGN-SYSTEM.md','INTERACTION-SPEC.md','ACCEPTANCE-CRITERIA.md','AGENTS.md']
+    .map(name => repositoryFiles + name));
+  await shot('dashboard-desktop');
+  pass('T21','Dashboard dapat dimuat ulang dan memuat enam tautan dokumen masukan di repo Eksperimen 2.');
+
+  assert.deepEqual(await page.locator('.dashboard-stats dd').allTextContents(), ['12', '6', '2022–2025']);
+  await page.getByRole('link', {name:'Artikel 3 karya'}).click();
+  await page.getByRole('heading', {name:'Hasil pencarian',exact:true}).waitFor();
+  await count(3);
+  assert.ok(page.url().endsWith('#/hasil?type=Artikel'));
+  assert.deepEqual(await page.locator('.record-card .kind').allTextContents(), ['Artikel','Artikel','Artikel']);
+  pass('T22','Ringkasan sesuai dataset dan membuka hasil sesuai jenis karya yang dipilih.');
+
+  await page.goBack();
+  await dashboardHeading.waitFor();
+  for (const width of [1440,768,390,320]) {
+    await page.setViewportSize({width,height:900});
+    assert.equal(await page.evaluate(() => document.documentElement.scrollWidth > innerWidth),false,`${width}px Dashboard overflow`);
+  }
+  await page.reload({waitUntil:'networkidle'});
+  await dashboardHeading.waitFor();
+  await page.keyboard.press('Tab');
+  await page.keyboard.press('Enter');
+  assert.equal(await page.locator('#main').evaluate(el => el === document.activeElement),true);
+  const firstAction = page.locator('.dashboard-actions a').first();
+  await page.keyboard.press('Tab');
+  assert.equal(await firstAction.evaluate(el => el === document.activeElement && getComputedStyle(el).outlineWidth === '3px'),true);
+  await firstAction.blur();
+  await shot('dashboard-320');
+  pass('T23','Dashboard muat pada empat lebar layar dan aksi pertama memiliki fokus keyboard yang terlihat.');
   assert.deepEqual(runtimeErrors,[]);
   await fs.writeFile(path.join(out,'hasil-browser.json'),JSON.stringify({checkedAt:new Date().toISOString(),browser:await browser.version(),results,runtimeErrors,pass:results.length},null,2)+'\n');
 } catch(error) {
