@@ -6,6 +6,8 @@ Semua perubahan penting pada Eksperimen 2 (PRD + UX Skill) dicatat di sini, dari
 
 Tidak ada perubahan pada kode aplikasi maupun enam dokumen input. Versi aplikasi tetap 1.0.0.
 
+Pembaruan dokumentasi dan deployment ini dikerjakan dengan Claude (Claude Code), sehingga commit-nya mencantumkan Claude sebagai co-author. Aplikasi dan enam dokumen input versi 1.0 dibuat dengan Codex pada 17 November 2026, sesuai [catatan iterasi](catatan/PROMPT-DAN-ITERASI.md). Hasil eksperimen tidak berubah.
+
 ### Ditambahkan
 
 - `CHANGELOG.md` ini, disusun dari riwayat commit dan catatan iterasi.
