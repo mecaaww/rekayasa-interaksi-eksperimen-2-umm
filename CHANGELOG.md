@@ -2,6 +2,22 @@
 
 Semua perubahan penting pada Eksperimen 2 (PRD + UX Skill) dicatat di sini, dari yang terbaru. Format mengikuti [Keep a Changelog](https://keepachangelog.com/id-ID/1.1.0/). Catatan lengkap setiap tahap ada di [catatan/PROMPT-DAN-ITERASI.md](catatan/PROMPT-DAN-ITERASI.md), dan hasil pengujian di [catatan/HASIL-EKSPERIMEN.md](catatan/HASIL-EKSPERIMEN.md).
 
+## Riwayat update
+
+Tanggal dan jam diambil dari waktu commit Git, dalam WIB (UTC+7). Rinciannya ada di bagian versi di bawah tabel.
+
+| Tanggal | Jam | Commit | Versi | Isi update |
+| --- | --- | --- | --- | --- |
+| 17 Nov 2026 | 19.22 | `aac6293` | 1.0 | Enam dokumen input (PRD, UX Skill, AGENTS) ditetapkan sebelum kode; dataset disalin dari Eksperimen 1 |
+| 17 Nov 2026 | 19.28 | `b1c178f` | 1.0 | Implementasi aplikasi dari enam dokumen |
+| 17 Nov 2026 | 23.12 | `e84a013` | 1.0, tag `eksperimen-2-v1` | Pengujian T01–T20, bukti, laporan, perbandingan A/B, dan panduan uji responden |
+| 12 Des 2026 | 10.10 | `35205bf` | Dokumentasi progres | README berisi PRD lengkap dan bagian UX Skill, CHANGELOG dibuat |
+| 12 Des 2026 | 10.11 | `83b6e3f` (branch `gh-pages`) | Dokumentasi progres | Deployment publik ke GitHub Pages |
+| 12 Des 2026 | 10.16 | `b2d1cdb` | Dokumentasi progres | Keterangan AI yang dipakai untuk pembaruan dokumentasi |
+| 12 Des 2026 | 10.20 | – | Dokumentasi progres | Tabel riwayat update ini |
+
+Jarak antara commit `b1c178f` (19.28) dan `e84a013` (23.12) sudah termasuk jeda, jadi bukan durasi kerja aktif. Lihat `catatan/waktu-pengerjaan.json`.
+
 ## [Dokumentasi progres] – 2026-12-12
 
 Tidak ada perubahan pada kode aplikasi maupun enam dokumen input. Versi aplikasi tetap 1.0.0.
