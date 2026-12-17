@@ -17,6 +17,9 @@ Tanggal dan jam diambil dari waktu commit Git, dalam WIB (UTC+7). Rinciannya ada
 | 12 Des 2026 | 10.11 | `83b6e3f` (branch `gh-pages`) | Dokumentasi progres | Deployment publik ke GitHub Pages |
 | 12 Des 2026 | 10.16 | `b2d1cdb` | Dokumentasi progres | Keterangan AI yang dipakai untuk pembaruan dokumentasi |
 | 12 Des 2026 | 10.20 | – | Dokumentasi progres | Tabel riwayat update ini |
+| 17 Des 2026 | 15.51 | `102bb53` | Sinkronisasi | Update Dashboard 6 Desember digabung dengan dokumentasi 12 Desember; README disusun ulang dari PRD versi 1.2 |
+| 17 Des 2026 | 15.52 | `31dc4e4` (branch `gh-pages`) | Sinkronisasi | GitHub Pages diperbarui ke versi 1.1 yang memuat Dashboard |
+| 17 Des 2026 | 16.17 | – | Sinkronisasi | Baris 17 Desember pada tabel ini |
 
 Jarak antara commit `b1c178f` (19.28) dan `e84a013` (23.12) sudah termasuk jeda, jadi bukan durasi kerja aktif. Lihat `catatan/waktu-pengerjaan.json`.
 
