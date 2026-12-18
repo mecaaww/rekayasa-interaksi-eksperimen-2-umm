@@ -1,5 +1,12 @@
 # Eksperimen 2: PRD + UX Skill
 
+| Identitas | Keterangan |
+| --- | --- |
+| Nama | Rima Marsya Putri Sabrina |
+| NIM | 202310370311425 |
+| Kelas | Rekayasa Interaksi C |
+| Universitas | Universitas Muhammadiyah Malang |
+
 Repository ini berisi prototipe perbaikan pencarian UMM Institutional Repository untuk tugas mata kuliah Rekayasa Interaksi. Pada Eksperimen 2, aplikasi dibangun oleh AI coding agent dari PRD yang sama dengan Eksperimen 1, ditambah lima dokumen UX Skill, yaitu ACCEPTANCE-CRITERIA.md, AGENTS.md, DESIGN-SYSTEM.md, INTERACTION-SPEC.md, dan UX-SPEC.md. Hasilnya dibandingkan dengan Eksperimen 1 yang hanya memakai PRD.
 
 Versi terbaru adalah versi 1.1. Aplikasi terdiri atas halaman beranda, Dashboard, hasil pencarian, Advanced Search, dan detail karya.

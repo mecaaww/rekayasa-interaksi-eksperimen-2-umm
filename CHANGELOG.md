@@ -6,7 +6,8 @@ Dokumen ini mencatat perubahan pada Eksperimen 2 (PRD + UX Skill). Catatan disus
 
 | Tanggal | Jam | Commit | Versi | Isi update |
 | --- | --- | --- | --- | --- |
-| 18 Des 2026 | 20.44 | – | Dokumentasi | Penulisan README, CHANGELOG, keenam dokumen masukan, dan catatan eksperimen dirapikan |
+| 19 Des 2026 | 04.02 | – | Dokumentasi | Identitas mahasiswa ditambahkan di awal README |
+| 18 Des 2026 | 20.44 | `30b5b0b` | Dokumentasi | Penulisan README, CHANGELOG, keenam dokumen masukan, dan catatan eksperimen dirapikan |
 | 18 Des 2026 | 20.22 | `0fc2a29` | Dokumentasi | Branch `main` disamakan dengan versi terbaru |
 | 17 Des 2026 | 16.17 | `e31e875` | Dokumentasi | Baris 17 Desember ditambahkan pada tabel ini |
 | 17 Des 2026 | 15.52 | `31dc4e4` (branch `gh-pages`) | 1.1 | Website di GitHub Pages diperbarui ke versi 1.1 yang memuat Dashboard |
@@ -22,6 +23,14 @@ Dokumen ini mencatat perubahan pada Eksperimen 2 (PRD + UX Skill). Catatan disus
 | 17 Nov 2026 | 19.22 | `aac6293` | 1.0 | Keenam dokumen masukan ditetapkan sebelum kode ditulis, dan dataset disalin dari Eksperimen 1 |
 
 Selisih waktu antara commit `b1c178f` (19.28) dan `e84a013` (23.12) sudah termasuk jeda, sehingga bukan durasi kerja aktif. Rinciannya ada di `catatan/waktu-pengerjaan.json`. Pembaruan dokumentasi 12 Desember dibuat dari salinan di GitHub yang saat itu masih versi 1.0, karena update Dashboard 6 Desember belum di-push. Kedua jalur tersebut baru digabung pada 17 Desember.
+
+## 19 Desember 2026: Identitas Mahasiswa
+
+Tidak ada perubahan pada kode aplikasi maupun website. Pembaruan ini dikerjakan dengan Claude (Claude Code).
+
+### Ditambahkan
+
+- Tabel identitas mahasiswa (nama, NIM, kelas, dan universitas) di awal README.
 
 ## 18 Desember 2026: Perapian Dokumentasi dan Sinkronisasi Branch
 
