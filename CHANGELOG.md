@@ -30,7 +30,7 @@ Tidak ada perubahan pada kode aplikasi maupun website. Pembaruan ini dikerjakan 
 
 ### Ditambahkan
 
-- Tabel identitas mahasiswa (nama, NIM, kelas, dan universitas) di awal README.
+- Tabel identitas mahasiswa (nama, NIM, dan kelas) di awal README.
 
 ## 18 Desember 2026: Perapian Dokumentasi dan Sinkronisasi Branch
 
