@@ -1,84 +1,89 @@
-# Hasil Eksperimen 2
+# Hasil Pengujian Teknis Eksperimen 2
 
-Eksperimen B mengimplementasikan kebutuhan UX01–UX06 berdasarkan enam dokumen yang disimpan sebelum kode. **T01–T20 lulus secara teknis**. **U01–U04 belum diuji dengan responden**.
+Eksperimen 2 (B) mengimplementasikan kebutuhan UX01–UX06 berdasarkan enam dokumen yang disimpan sebelum kode ditulis. Seluruh kriteria teknis T01–T20 lulus. Kriteria U01–U04 belum diuji dengan responden. Pada revisi 1.1, kriteria T21–T23 untuk Dashboard juga lulus.
 
-## Pelaksanaan dan kondisi
+## 1. Pelaksanaan
 
 | Aspek | Keterangan |
 | --- | --- |
 | Tanggal | 17 November 2026, WIB |
-| Platform | Codex; kelanjutan chat Eksperimen 1 |
-| Input | PRD, UX-SPEC, DESIGN-SYSTEM, INTERACTION-SPEC, ACCEPTANCE-CRITERIA, AGENTS |
-| Commit dokumen | aac6293ba1bf326a6bb0367607b6849b6e5c5326 |
-| Commit implementasi awal | b1c178f599e83e72da744e2bd8da6dda98f5bc63 |
-| Teknologi | HTML, CSS, ES modules; tanpa framework |
-| Runtime pengujian | Node.js v24.22.1; Chrome 157.0.8103.51 melalui Playwright |
-| Data | 12 karya fiktif identik dengan baseline A versi 1.1 |
-| Unit test | 12/12 Pass; perintah node --test tests/model.test.mjs, exit 0 |
-| Browser | 19/19 skenario Pass; tidak ada JavaScript pageerror |
-| Kontrol baseline | 16.800 kombinasi menghasilkan ID dan urutan sama |
-| Warna | 22/22 pasangan memenuhi target yang ditetapkan |
-| Ukuran layar | 1440, 768, 390, 320px; empat halaman per ukuran tanpa overflow horizontal |
+| Platform | Codex, sebagai kelanjutan chat Eksperimen 1 |
+| Dokumen masukan | PRD, UX-SPEC, DESIGN-SYSTEM, INTERACTION-SPEC, ACCEPTANCE-CRITERIA, dan AGENTS |
+| Commit dokumen | `aac6293ba1bf326a6bb0367607b6849b6e5c5326` |
+| Commit implementasi awal | `b1c178f599e83e72da744e2bd8da6dda98f5bc63` |
+| Teknologi | HTML, CSS, dan ES modules tanpa framework |
+| Lingkungan pengujian | Node.js v24.22.1 dan Chrome 157.0.8103.51 melalui Playwright |
+| Data | 12 karya fiktif yang identik dengan rilis pembanding A versi 1.1 |
+| Unit test | 12 dari 12 lulus dengan perintah `node --test tests/model.test.mjs` |
+| Pemeriksaan browser | 19 dari 19 skenario lulus tanpa galat JavaScript |
+| Kontrol terhadap A | 16.800 kombinasi pencarian menghasilkan ID dan urutan yang sama |
+| Warna | 22 dari 22 pasangan warna memenuhi target |
+| Ukuran layar | 1440, 768, 390, dan 320 px, masing-masing empat halaman, tanpa gulir horizontal |
 
-Hash enam dokumen dan bukti bahwa isinya tidak berubah sejak commit awal ada pada [input-manifest.json](input-manifest.json). Urutan commit menunjukkan dokumen dibuat sebelum implementasi. Ini bukan bukti eksperimen buta; agen telah mengetahui A.
+Hash keenam dokumen dan bukti bahwa isinya tidak berubah sejak commit awal tersimpan di [input-manifest.json](input-manifest.json). Urutan commit menunjukkan bahwa dokumen dibuat sebelum implementasi. Meskipun begitu, eksperimen ini bukan eksperimen buta karena agen sudah mengetahui hasil A.
 
-## Kriteria teknis
+## 2. Kriteria Teknis
 
-| ID | Status | Bukti |
+| Kode | Status | Bukti |
 | --- | --- | --- |
 | T01 | Pass | Pencarian awal menghasilkan empat karya. |
-| T02 | Pass | Pencarian ulang memakai Enter dan mempertahankan filter. |
-| T03 | Pass | Tujuh kolom berlabel, petunjuk permanen, dan fokus tidak hilang saat mengisi. |
-| T04 | Pass | Pratinjau 1, URL tetap sampai Terapkan, lalu hasil demo-08. |
-| T05 | Pass | Batal membuang draft dan kembali ke pencarian semula. |
-| T06 | Pass | Kosongkan isian hanya mengubah draft, pratinjau menjadi 12. |
-| T07 | Pass | Rentang terbalik/nonangka ditolak; isian lain dan fokus benar. |
-| T08 | Pass | Hapus satu chip memperbarui URL dan menjaga kata kunci serta fokus. |
-| T09 | Pass | Hapus filter mempertahankan q; Reset mengosongkan semuanya. |
-| T10 | Pass | Detail cocok dan kembali mempertahankan kriteria. |
-| T11 | Pass | Reload, Back, dan Forward mengikuti state URL. |
-| T12 | Pass | Hasil kosong tetap menunjukkan konteks dan tindakan pemulihan. |
-| T13 | Pass | Fetch gagal menampilkan error; retry mempertahankan pencarian. |
-| T14 | Pass | Masukan HTML di-escape dan tidak menjadi elemen aktif. |
-| T15 | Pass | Empat halaman pada 1440, 768, 390, dan 320px tanpa overflow. |
-| T16 | Pass | Skip link, keyboard Enter, outline fokus, label dan live status berfungsi. |
-| T17 | Pass | DM Sans, label Advanced Search, dan token marun konsisten pada empat halaman. |
-| T18 | Pass | Kriteria URL tidak sah terlihat dan bisa diperbaiki. |
-| T19 | Pass | Rute dan ID tidak tersedia memiliki pesan dan jalan kembali. |
-| T20 | Pass | 12 data identik; hasil dan urutan sama pada 16.800 kombinasi pencarian. |
+| T02 | Pass | Pencarian ulang dengan tombol Enter mempertahankan filter. |
+| T03 | Pass | Tujuh kolom berlabel, petunjuk selalu terlihat, dan fokus tidak hilang saat mengisi. |
+| T04 | Pass | Pratinjau menunjukkan satu hasil, URL tidak berubah sebelum Terapkan pencarian, lalu hasilnya demo-08. |
+| T05 | Pass | Batal membuang isian dan kembali ke pencarian semula. |
+| T06 | Pass | Kosongkan isian hanya mengubah isian form, dan pratinjau menjadi 12. |
+| T07 | Pass | Rentang tahun terbalik dan tahun berisi huruf ditolak, isian lain tetap ada, dan fokus pindah dengan benar. |
+| T08 | Pass | Menghapus satu penanda kriteria memperbarui URL serta mempertahankan kata kunci dan fokus. |
+| T09 | Pass | Hapus filter mempertahankan kata kunci, sedangkan Reset pencarian mengosongkan semuanya. |
+| T10 | Pass | Detail sesuai dengan karya, dan kembali ke hasil mempertahankan kriteria. |
+| T11 | Pass | Muat ulang, Back, dan Forward mengikuti kondisi pada URL. |
+| T12 | Pass | Hasil kosong tetap menampilkan kriteria dan tombol pemulihan. |
+| T13 | Pass | Kegagalan memuat data menampilkan pesan kesalahan, dan Coba lagi mempertahankan pencarian. |
+| T14 | Pass | Masukan berupa HTML di-*escape* dan tidak menjadi elemen aktif. |
+| T15 | Pass | Empat halaman pada lebar 1440, 768, 390, dan 320 px tanpa gulir horizontal. |
+| T16 | Pass | *Skip link*, tombol Enter, garis fokus, label, dan status langsung berfungsi. |
+| T17 | Pass | Font DM Sans, label Advanced Search, dan token warna marun konsisten pada empat halaman. |
+| T18 | Pass | Kriteria tidak sah dari URL terlihat dan dapat diperbaiki. |
+| T19 | Pass | Alamat dan ID yang tidak tersedia menampilkan pesan dan tautan untuk kembali. |
+| T20 | Pass | Ke-12 data identik, dan hasil serta urutannya sama pada 16.800 kombinasi pencarian. |
 
-T01–T19 dirinci pada [hasil-browser.json](bukti/hasil-browser.json), T20 pada [kontrol-baseline.json](bukti/kontrol-baseline.json). Unit test melengkapi validasi, escaping, URL dan dataset. Pengujian injeksi HTML dilakukan pada lingkungan prototipe sendiri.
+Rincian T01–T19 ada di [hasil-browser.json](bukti/hasil-browser.json), sedangkan T20 ada di [kontrol-baseline.json](bukti/kontrol-baseline.json). Unit test melengkapi pemeriksaan validasi, *escaping*, URL, dan dataset. Pengujian injeksi HTML hanya dilakukan pada lingkungan prototipe sendiri.
 
-Inspeksi visual dilakukan pada beranda/hasil/form desktop, form tablet, hasil dan detail ponsel, form 320px, serta pesan validasi dan gagal muat. Teks, label, wrapping, tombol dan hierarki terbaca pada screenshot yang ditinjau. Semua 16 kombinasi halaman/ukuran memiliki screenshot di folder bukti. Screenshot merupakan bukti teknis tampilan, bukan penilaian estetika oleh responden.
+Pengamatan visual dilakukan pada beranda, hasil, dan form di desktop, form di tablet, hasil dan detail di ponsel, form pada lebar 320 px, serta pesan validasi dan kegagalan memuat. Teks, label, perpindahan baris, tombol, dan hierarki terbaca pada screenshot yang ditinjau. Ke-16 kombinasi halaman dan ukuran layar memiliki screenshot di folder bukti. Screenshot ini merupakan bukti teknis tampilan, bukan penilaian estetika oleh responden.
 
-[Kontras warna](bukti/kontras.json) memeriksa token teks utama, teks pendukung, marun, kesalahan, highlight, batas input dan fokus pada latar yang dipakai. Pemeriksaan ini tidak mencakup audit aksesibilitas menyeluruh atau pengalaman pembaca layar.
+Pemeriksaan [kontras warna](bukti/kontras.json) mencakup token teks utama, teks pendukung, marun, kesalahan, penanda kata, batas kolom isian, dan fokus pada latar yang dipakai. Pemeriksaan ini bukan audit aksesibilitas menyeluruh dan tidak mencakup pengalaman pengguna pembaca layar.
 
-## Kriteria pengguna
+## 3. Kriteria Uji Responden
 
-| ID | Status | Alasan |
+| Kode | Status | Alasan |
 | --- | --- | --- |
-| U01 | Not Tested | Belum mengamati pencarian ulang oleh responden |
-| U02 | Not Tested | Belum mengamati pemahaman dan pengisian Advanced Search |
-| U03 | Not Tested | Belum mengamati pemahaman kriteria aktif |
-| U04 | Not Tested | Belum mengamati tindakan detail dan kembali tanpa arahan |
+| U01 | Not Tested | Pencarian ulang oleh responden belum diamati |
+| U02 | Not Tested | Pemahaman dan pengisian Advanced Search oleh responden belum diamati |
+| U03 | Not Tested | Pemahaman responden terhadap kriteria aktif belum diamati |
+| U04 | Not Tested | Tindakan membuka detail dan kembali tanpa arahan belum diamati |
 
-Gunakan [panduan uji](PANDUAN-UJI-RESPONDEN.md) untuk pengumpulan data berikutnya. Tidak ada skor UX, waktu responden, hasil wawancara atau klaim peningkatan kemudahan yang diisi secara sintetis.
+Pengujian dengan responden dilaksanakan pada Worksheet 13 sesuai [rencana uji](PANDUAN-UJI-RESPONDEN.md). Tidak ada skor UX, waktu responden, hasil wawancara, atau klaim peningkatan kemudahan yang diisi tanpa data nyata.
 
-## Temuan dan iterasi
+## 4. Temuan selama Pengerjaan
 
-1. Aplikasi dibuat dalam satu tahap implementasi dari spesifikasi. Sesudah commit implementasi awal, tidak ditemukan kegagalan fungsi aplikasi pada cakupan tes yang dijalankan.
-2. Putaran browser pertama berhenti pada T16 karena skenario keyboard dimulai sesudah navigasi hash yang masih mempertahankan fokus sebelumnya. Harness diubah untuk reload sebagai kunjungan baru sebelum menguji Tab pertama. Ini revisi setup tes, bukan perubahan perilaku aplikasi. Bukti historis ada pada [browser-failure-initial.json](bukti/browser-failure-initial.json).
-3. Screenshot full-page setelah validasi pernah menangkap posisi elemen fixed/sticky ketika halaman sedang tergulir. Pengambilan screenshot distandarkan dari posisi atas, lalu suite dijalankan ulang. Hasil akhir tetap 19/19 Pass.
-4. Dua pemeriksaan tambahan memverifikasi kesetaraan data/hasil A–B dan kontras token. Keduanya lulus tanpa perubahan aplikasi.
+1. Aplikasi dibuat dalam satu tahap implementasi berdasarkan spesifikasi. Setelah commit implementasi awal, tidak ditemukan kegagalan fungsi aplikasi pada cakupan tes yang dijalankan.
+2. Putaran pemeriksaan browser pertama berhenti pada T16. Skenario keyboard dimulai setelah perpindahan halaman yang masih mempertahankan fokus sebelumnya. Skrip tes diubah agar memuat ulang halaman sebagai kunjungan baru sebelum menguji tombol Tab pertama. Perubahan ini hanya pada pengaturan tes, bukan pada perilaku aplikasi. Bukti awalnya tersimpan di [browser-failure-initial.json](bukti/browser-failure-initial.json).
+3. Screenshot satu halaman penuh setelah validasi pernah menangkap posisi elemen yang menempel di layar ketika halaman sedang digulir. Pengambilan screenshot kemudian distandarkan dari posisi paling atas, lalu seluruh tes dijalankan ulang. Hasil akhirnya tetap 19 dari 19 lulus.
+4. Dua pemeriksaan tambahan, yaitu kesamaan data dan hasil antara A dan B serta kontras token warna, lulus tanpa perubahan aplikasi.
 
-## Waktu dan batas kesimpulan
+## 5. Waktu Pengerjaan dan Batas Kesimpulan
 
-Lihat [waktu-pengerjaan.json](waktu-pengerjaan.json). Dari snapshot dokumen ke browser pertama yang lulus sekitar 11 menit 31 detik. Riset dan penyusunan dokumen sebelum snapshot tidak termasuk. Setelah itu ada jeda sebelum kelanjutan verifikasi/pengemasan. Durasi kerja aktif keseluruhan tidak dapat dihitung secara andal; jangan memakai selisih timestamp sebagai klaim B lebih cepat.
+Catatan waktu tersimpan di [waktu-pengerjaan.json](waktu-pengerjaan.json). Waktu dari penyimpanan dokumen sampai pemeriksaan browser pertama yang lulus adalah sekitar 11 menit 31 detik. Waktu riset dan penyusunan dokumen sebelumnya tidak termasuk. Setelah itu ada jeda sebelum verifikasi dan pengemasan dilanjutkan, sehingga durasi kerja aktif secara keseluruhan tidak dapat dihitung dengan andal. Selisih waktu commit tidak dapat dipakai untuk menyatakan bahwa B lebih cepat.
 
-Hasil teknis menunjukkan implementasi dapat dijalankan dan perilaku yang ditetapkan dapat direproduksi. Belum ada koneksi ke layanan UMM, berkas karya asli, pengujian beban, audit keamanan penuh atau uji responden. Perbandingan dengan A dijelaskan pada [PERBANDINGAN-A-B.md](PERBANDINGAN-A-B.md).
+Hasil teknis menunjukkan bahwa implementasi dapat dijalankan dan perilaku yang ditetapkan dapat diulang. Pengujian ini belum mencakup koneksi ke layanan UMM, berkas karya asli, uji beban, audit keamanan menyeluruh, maupun uji responden. Perbandingan dengan A dijelaskan di [PERBANDINGAN-A-B.md](PERBANDINGAN-A-B.md).
 
-## Pemeriksaan Dashboard versi 1.1
+## 6. Pemeriksaan Dashboard Versi 1.1
 
-Pada 6 Desember 2026, 12 tes logika dan 22 pemeriksaan browser lulus. T21 memverifikasi menu Dashboard, muat ulang, dan enam tautan dokumen. T22 memverifikasi 12 karya dari 6 program studi, rentang 2022–2025, dan 3 hasil untuk jenis Artikel. T23 memeriksa fokus keyboard dan tampilan pada 1440, 768, 390, serta 320 px. Pemeriksaan T20 kembali menemukan hasil dan urutan yang sama pada 16.800 kombinasi dengan rilis pembanding A.
+Pada 6 Desember 2026, 12 tes logika dan 22 pemeriksaan browser lulus. T21 memeriksa menu Dashboard, muat ulang halaman, dan tautan keenam dokumen. T22 memeriksa ringkasan 12 karya dari 6 program studi dengan rentang tahun 2022–2025, serta 3 hasil untuk jenis Artikel. T23 memeriksa fokus keyboard dan tampilan pada lebar 1440, 768, 390, dan 320 px. Pemeriksaan T20 kembali menemukan hasil dan urutan yang sama dengan rilis pembanding A pada 16.800 kombinasi.
 
-[Hasil browser](bukti/dashboard/hasil-browser.json) · [Kontrol baseline](bukti/dashboard/kontrol-baseline.json) · [Dashboard desktop](bukti/dashboard/dashboard-desktop.png) · [Dashboard ponsel 320 px](bukti/dashboard/dashboard-320.png)
+Bukti pemeriksaan Dashboard:
+
+- [Hasil pemeriksaan browser](bukti/dashboard/hasil-browser.json)
+- [Kontrol terhadap A](bukti/dashboard/kontrol-baseline.json)
+- [Dashboard pada desktop](bukti/dashboard/dashboard-desktop.png)
+- [Dashboard pada ponsel 320 px](bukti/dashboard/dashboard-320.png)
