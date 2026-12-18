@@ -1,41 +1,44 @@
-# Perbandingan Teramati Eksperimen A dan B
+# Perbandingan Eksperimen 1 dan Eksperimen 2
 
-Tanggal: 17 November 2026. Pembanding adalah **A versi 1.1**, setelah revisi Advanced Search dan DM Sans. Catatan lama A yang menyebut “Eksperimen 2 belum dibuat” adalah kondisi saat A dirilis; baseline tersebut sengaja tidak ditulis ulang.
+Dokumen ini merinci perbandingan antara Eksperimen 1 (A, PRD Only) dan Eksperimen 2 (B, PRD + UX Skill). Perbandingan pertama dibuat pada 17 November 2026 dengan pembanding A versi 1.1, yaitu setelah revisi label Advanced Search dan font DM Sans. Pada 6 Desember 2026, kedua eksperimen mendapat tambahan menu Dashboard. Catatan lama A yang menyebut "Eksperimen 2 belum dibuat" adalah kondisi saat A dirilis dan sengaja tidak ditulis ulang.
 
-## Kontrol perbandingan
+## 1. Kesamaan Kondisi
 
-| Aspek | A / Eksperimen 1 | B / Eksperimen 2 |
+| Aspek | Eksperimen 1 (A) | Eksperimen 2 (B) |
 | --- | --- | --- |
-| Produk | Pencarian repository UMM, UX01–UX06 | Enam kebutuhan yang sama |
-| Input spesifikasi | PRD.md | PRD dan lima dokumen pendamping |
-| Platform | Codex | Codex, chat yang sama |
-| Teknologi | HTML/CSS/JavaScript tanpa framework | HTML/CSS/ES modules tanpa framework |
-| Label dan font | Advanced Search, DM Sans | Sama |
-| Data | 12 karya fiktif | Identik setiap field |
-| Pencarian | Token AND, tahun inklusif, tahun terbaru | Hasil dan urutan sama pada 16.800 kombinasi |
-| Sumber versi | Tag eksperimen-1-v1.1 | Tag eksperimen-2-v1 |
+| Produk | Pencarian repository UMM dengan kebutuhan UX01–UX06, ditambah UX07 sejak 6 Desember 2026 | Kebutuhan yang sama |
+| Dokumen masukan | PRD.md | PRD.md dan lima dokumen UX Skill |
+| Platform | Codex | Codex, pada chat yang sama |
+| Teknologi | HTML, CSS, dan JavaScript tanpa framework | HTML, CSS, dan ES modules tanpa framework |
+| Label dan font | Advanced Search dan DM Sans | Sama |
+| Data | 12 karya fiktif | Identik pada setiap kolom |
+| Aturan pencarian | Semua kata harus cocok (AND), rentang tahun inklusif, dan urutan tahun terbaru | Hasil dan urutan sama pada 16.800 kombinasi pencarian |
+| Rilis pembanding | Tag `eksperimen-1-v1.1` | Tag `eksperimen-2-v1` |
 
-Commit baseline A: 27d247a2b3099768dba73faafc17fe138db71163. Bukti kontrol B: [kontrol-baseline.json](bukti/kontrol-baseline.json).
+Commit pembanding A adalah `27d247a2b3099768dba73faafc17fe138db71163`. Bukti kontrol B tersimpan di [bukti/kontrol-baseline.json](bukti/kontrol-baseline.json).
 
-## Perbedaan implementasi yang dapat diamati
+## 2. Perbedaan Hasil Implementasi
 
-| Aspek | A | B |
+| Aspek | Eksperimen 1 (A) | Eksperimen 2 (B) |
 | --- | --- | --- |
-| Form Advanced Search | Label, petunjuk dan penerapan kriteria | Form dikelompokkan, dengan pratinjau jumlah dan kriteria draft |
-| Kriteria aktif | Ringkasan kriteria dan tindakan ubah/reset | Ringkasan dengan penghapusan kriteria satu per satu |
-| Status pencarian | Hasil, kondisi kosong dan validasi tahun | Membedakan loading, gagal muat/retry, isian tidak valid, dan hasil kosong |
-| Aturan tampilan | Diputuskan saat implementasi PRD | Token dan komponen ditentukan dalam DESIGN-SYSTEM sebelum kode |
-| Aturan interaksi | Diterjemahkan dari kebutuhan PRD | Draft, Batal, hapus, URL dan fokus dirinci sebelum kode |
-| Verifikasi tersimpan | 10 tes logika, 13 pemeriksaan browser pada laporan A | 12 tes logika, 19 skenario browser, kontrol data/hasil dan 22 pasangan warna |
-| Uji responden | Belum dilakukan | Belum dilakukan |
+| Form Advanced Search | Label, petunjuk, dan penerapan kriteria | Kolom dikelompokkan dan dilengkapi pratinjau jumlah hasil serta kriteria yang belum diterapkan |
+| Kriteria aktif | Ringkasan kriteria dengan tombol ubah dan reset | Penanda kriteria yang dapat dihapus satu per satu |
+| Kondisi pencarian | Hasil, hasil kosong, dan validasi tahun | Kondisi memuat, gagal memuat dengan tombol Coba lagi, isian tidak valid, dan hasil kosong dibedakan |
+| Aturan tampilan | Ditentukan saat implementasi PRD | Token warna dan komponen ditetapkan di DESIGN-SYSTEM.md sebelum kode ditulis |
+| Aturan interaksi | Diterjemahkan dari kebutuhan PRD | Isian sementara, tombol Batal, penghapusan kriteria, URL, dan fokus dirinci sebelum kode ditulis |
+| Dashboard | Ringkasan koleksi dan satu dokumen masukan | Ringkasan koleksi dan enam dokumen masukan |
+| Verifikasi teknis (versi 1.0 dan 1.1 pada A, versi 1.0 pada B) | 10 tes logika dan 13 pemeriksaan browser | 12 tes logika, 19 skenario browser, kontrol data dan hasil, serta 22 pasangan warna |
+| Verifikasi teknis setelah Dashboard | 10 tes logika dan 16 pemeriksaan browser | 12 tes logika dan 22 pemeriksaan browser |
+| Uji responden | Dilaksanakan pada Worksheet 13 | Dilaksanakan pada Worksheet 13 |
 
-Jumlah tes berbeda karena spesifikasi dan cakupan pemeriksaan berbeda. Angka tersebut bukan skor kualitas yang dapat dibandingkan langsung. Perbedaan interaksi B memperinci UX03–UX06 dan tidak menambahkan akun, unggah atau mesin pencari baru.
+Jumlah tes berbeda karena spesifikasi dan cakupan pemeriksaannya berbeda, sehingga angka tersebut bukan skor kualitas yang dapat dibandingkan secara langsung. Perbedaan interaksi pada B merinci UX03–UX06 dan tidak menambahkan akun, unggah karya, atau mesin pencari baru.
 
-## Batas penafsiran
+## 3. Batas Penafsiran
 
-Pengerjaan B berlangsung setelah A dalam chat yang sama. Agen memiliki konteks dan pengalaman implementasi A. Penyusunan spesifikasi dan implementasi B juga dilakukan oleh agen yang sama. Karena itu tidak bisa mengisolasi pengaruh jumlah dokumen dari efek belajar, keputusan implementasi atau tambahan perhatian pada pengujian.
+Eksperimen 2 dikerjakan setelah Eksperimen 1 dalam chat yang sama. Agen sudah memiliki konteks dan pengalaman dari implementasi A. Penyusunan spesifikasi dan implementasi B juga dilakukan oleh agen yang sama. Karena itu, pengaruh jumlah dokumen tidak dapat dipisahkan dari efek belajar, keputusan implementasi, maupun perhatian tambahan pada pengujian.
 
-Durasi aktif kedua eksperimen tidak diukur dengan batas yang sepenuhnya setara. Terdapat jeda sebelum kelanjutan pengemasan B; timestamp kalender tidak boleh dianggap seluruhnya sebagai waktu kerja aktif. Jangan menyatakan B lebih cepat, lebih mudah digunakan, atau lebih baik berdasarkan hasil teknis ini.
+Durasi kerja aktif kedua eksperimen juga tidak diukur dengan batas yang sepenuhnya setara. Ada jeda sebelum pengemasan B dilanjutkan, sehingga selisih waktu commit tidak dapat dianggap sebagai waktu kerja aktif. Berdasarkan hasil teknis ini saja, B tidak dapat dinyatakan lebih cepat, lebih mudah digunakan, atau lebih baik.
 
-Untuk menilai UX, jalankan empat tugas yang sama dengan perangkat/data yang sama dan variasikan urutan A/B antarresponden. Catat keberhasilan, waktu, kesalahan dan bantuan. Lembar persiapan tersedia di [PANDUAN-UJI-RESPONDEN.md](PANDUAN-UJI-RESPONDEN.md).
+## 4. Pengujian dengan Responden
 
+Untuk menilai UX, kedua versi diuji dengan tugas, data, dan perangkat yang sama, dan urutan versinya divariasikan antarresponden. Rencana pengujian tersedia di [PANDUAN-UJI-RESPONDEN.md](PANDUAN-UJI-RESPONDEN.md). Hasilnya dilaporkan pada laporan Worksheet 13.

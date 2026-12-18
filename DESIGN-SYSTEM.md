@@ -1,65 +1,77 @@
 # Design System
 
-## Pencarian UMM Institutional Repository
+| Keterangan | Isi |
+| --- | --- |
+| Produk | Perbaikan Pencarian UMM Institutional Repository |
+| Versi | 1.1 (6 Desember 2026) |
+| Eksperimen | Eksperimen 2 (PRD + UX Skill) |
+| Dokumen acuan | PRD.md, UX-SPEC.md |
+| Catatan | Penulisan dirapikan pada 18 Desember 2026 tanpa mengubah isi ketentuan |
 
-Versi 1.1 · Eksperimen 2
+## 1. Arah Visual
 
-Arah visual: portal akademik yang tenang, mudah dipindai, dan menonjolkan pencarian. Gunakan marun dan netral hangat agar identitas tetap sejalan dengan Eksperimen 1. Ketentuan pengguna **DM Sans** mengungguli font Inter pada contoh dosen.
+Tampilan dirancang seperti portal akademik yang tenang, mudah dipindai, dan menonjolkan pencarian. Warna utama adalah marun dengan warna netral yang hangat agar identitasnya tetap sejalan dengan Eksperimen 1. Ketentuan pengguna untuk memakai font DM Sans menggantikan font Inter yang dipakai pada contoh dari dosen.
 
-## Token warna
+## 2. Token Warna
 
-| CSS token | Nilai | Pemakaian |
+| Token CSS | Nilai | Pemakaian |
 | --- | --- | --- |
-| `--brand` | `#8e2434` | Tombol utama, tautan, navigasi aktif |
-| `--brand-hover` | `#731a28` | Hover tombol utama |
-| `--brand-soft` | `#f9eef0` | Chip dan latar aksen |
+| `--brand` | `#8e2434` | Tombol utama, tautan, dan menu aktif |
+| `--brand-hover` | `#731a28` | Tombol utama saat disorot |
+| `--brand-soft` | `#f9eef0` | Penanda kriteria dan latar aksen |
 | `--canvas` | `#f6f5f1` | Latar halaman |
 | `--surface` | `#ffffff` | Form dan kartu |
 | `--ink` | `#252b2b` | Teks utama |
 | `--muted` | `#58615d` | Teks pendukung |
-| `--line` | `#d7dbd4` | Batas area noninteraktif |
-| `--control-line` | `#7d877f` | Batas input |
+| `--line` | `#d7dbd4` | Batas area yang tidak dapat diklik |
+| `--control-line` | `#7d877f` | Batas kolom isian |
 | `--danger` | `#a32235` | Pesan kesalahan |
-| `--focus` | `#9b4d12` | Outline fokus |
+| `--focus` | `#9b4d12` | Garis fokus |
 
-Semua status memiliki teks, tidak hanya warna. Rasio kontras teks biasa ditargetkan minimal 4.5:1; verifikasi pasangan warna yang dipakai. Highlight pencarian menggunakan teks gelap di latar krem, tetap terbaca ketika dicetak.
+Setiap status ditunjukkan dengan teks, tidak hanya dengan warna. Rasio kontras teks biasa minimal 4,5:1, dan setiap pasangan warna yang dipakai harus diperiksa. Penanda kata yang cocok memakai teks gelap di atas latar krem agar tetap terbaca saat dicetak.
 
-## Tipografi
+## 3. Tipografi
 
-Satu keluarga font: `DM Sans, Arial, sans-serif`. Tidak ada font serif. Google Fonts boleh digunakan dengan fallback lokal.
+Seluruh teks memakai satu keluarga font, yaitu `DM Sans, Arial, sans-serif`. Font serif tidak dipakai. Font boleh dimuat dari Google Fonts dengan cadangan font lokal.
 
-| Peran | Desktop | Ponsel | Bobot | Line height |
+| Peran | Desktop | Ponsel | Ketebalan | Tinggi baris |
 | --- | --- | --- | --- | --- |
-| Judul beranda | 48px | 34px | 600 | 1.15 |
-| H1 halaman | 32px | 28px | 600 | 1.3 |
-| H2 bagian | 22px | 20px | 600 | 1.35 |
-| Judul karya | 18px | 18px | 600 | 1.5 |
-| Isi dan input | 16px | 16px | 400 | 1.6 |
-| Label dan metadata | 14px | 14px | 400–600 | 1.5 |
-| Caption | 12px | 12px | 400 | 1.5 |
+| Judul beranda | 48 px | 34 px | 600 | 1,15 |
+| Judul halaman (H1) | 32 px | 28 px | 600 | 1,3 |
+| Judul bagian (H2) | 22 px | 20 px | 600 | 1,35 |
+| Judul karya | 18 px | 18 px | 600 | 1,5 |
+| Isi dan kolom isian | 16 px | 16 px | 400 | 1,6 |
+| Label dan metadata | 14 px | 14 px | 400–600 | 1,5 |
+| Keterangan kecil | 12 px | 12 px | 400 | 1,5 |
 
-## Spasi dan layout
+## 4. Spasi dan Tata Letak
 
-Skala spasi CSS: 4, 8, 12, 16, 20, 24, 32, 40, 48, 64px. Lebar konten maksimum 1184px. Padding luar 32px desktop, 24px tablet, 16px ponsel. Breakpoint ponsel <640px; tablet 640–1023px; desktop ≥1024px. Form dua kolom hanya bila masing-masing kolom tetap terbaca. Pada ponsel seluruh kolom menggunakan satu kolom.
+| Unsur | Ketentuan |
+| --- | --- |
+| Skala spasi | 4, 8, 12, 16, 20, 24, 32, 40, 48, dan 64 px |
+| Lebar konten maksimum | 1184 px |
+| Jarak tepi luar | 32 px pada desktop, 24 px pada tablet, dan 16 px pada ponsel |
+| Batas ukuran layar | Ponsel di bawah 640 px, tablet 640–1023 px, dan desktop 1024 px ke atas |
+| Sudut membulat | 8 px untuk kontrol, 12 px untuk panel, dan 8 px untuk penanda kriteria |
 
-Radius: kontrol 8px, panel 12px, chip 8px. Bayangan ringan hanya pada panel besar. Border dan whitespace menjadi pemisah utama.
+Form dua kolom hanya dipakai jika setiap kolom tetap terbaca. Pada ponsel, semua kolom disusun dalam satu kolom. Bayangan tipis hanya dipakai pada panel besar, sedangkan pemisah utama antarbagian adalah garis batas dan ruang kosong.
 
-## Komponen dan state
+## 5. Komponen dan Kondisinya
 
-- **Button**: minimal tinggi 44px, teks 14–16px, bobot 600, padding horizontal 16px. Primary marun, secondary putih dengan border, ghost teks marun. Hover, focus, disabled, dan busy terdefinisi.
-- **Input/select**: tinggi minimal 48px, teks 16px, border `--control-line`, label 14px. Hint 14px selalu terlihat. Invalid menambah border danger serta pesan teks, bukan warna saja.
-- **Chip kriteria**: label + nilai yang bisa wrap, tombol hapus minimal 44px dengan nama “Hapus [label]”. Nilai panjang tidak boleh menutupi tombol.
-- **Kartu karya**: padding 24px desktop/20px ponsel, judul berupa tautan, metadata terpisah dari tindakan. Semua kartu memakai komponen yang sama.
-- **Panel pratinjau**: judul Pratinjau hasil, jumlah hasil, kriteria draft, teks belum diterapkan. Tidak menyerupai notifikasi keberhasilan.
-- **Pesan**: panel inline untuk hasil kosong dan kegagalan; error tetap tampil sampai diperbaiki. Tidak menutup formulir.
-- **Ikon**: SVG garis satu gaya, ukuran 20px, stroke 1.7. Ikon dekoratif `aria-hidden`; tindakan tetap memiliki teks atau nama aksesibel.
+1. Tombol memiliki tinggi minimal 44 px, ukuran teks 14–16 px, ketebalan 600, dan jarak samping 16 px. Tombol utama berwarna marun, tombol sekunder berwarna putih dengan garis tepi, dan tombol teks berwarna marun tanpa latar. Kondisi saat disorot, difokuskan, dinonaktifkan, dan sedang diproses semuanya ditentukan.
+2. Kolom isian dan pilihan memiliki tinggi minimal 48 px, ukuran teks 16 px, garis tepi `--control-line`, dan label 14 px. Petunjuk berukuran 14 px dan selalu terlihat. Isian yang tidak valid ditandai dengan garis tepi berwarna `--danger` dan pesan teks, tidak hanya dengan warna.
+3. Penanda kriteria (*chip*) berisi label dan nilai yang boleh berpindah baris, serta tombol hapus minimal 44 px dengan nama "Hapus [label]". Nilai yang panjang tidak boleh menutupi tombol hapus.
+4. Kartu karya memiliki jarak dalam 24 px pada desktop dan 20 px pada ponsel. Judul karya berupa tautan, dan metadata dipisahkan dari tombol tindakan. Semua kartu memakai komponen yang sama.
+5. Panel pratinjau berisi judul Pratinjau hasil, jumlah hasil, kriteria yang sedang diisi, dan keterangan bahwa kriteria belum diterapkan. Tampilannya tidak menyerupai notifikasi keberhasilan.
+6. Pesan untuk hasil kosong dan kegagalan ditampilkan dalam panel di dalam halaman. Pesan kesalahan tetap tampil sampai isian diperbaiki dan tidak menutupi form.
+7. Ikon berupa SVG garis dengan satu gaya, berukuran 20 px dengan ketebalan garis 1,7. Ikon hiasan diberi `aria-hidden`, sedangkan tombol tetap memiliki teks atau nama yang dapat dibaca pembaca layar.
 
-## Aturan aksesibilitas visual
+## 6. Aksesibilitas Visual
 
-Outline fokus 3px dengan offset 3px. Pengguna keyboard dapat mengenali fokus. Animasi hanya transisi 120ms dan dinonaktifkan melalui prefers-reduced-motion. Elemen sticky tidak menutupi fokus; nonaktifkan sticky pencarian di ponsel. Teks dan tombol harus tetap terbaca saat zoom/layar sempit.
+Garis fokus memiliki tebal 3 px dengan jarak 3 px dari elemen sehingga pengguna keyboard dapat melihat posisi fokus. Animasi hanya berupa transisi 120 ms dan dinonaktifkan jika pengguna memilih `prefers-reduced-motion`. Elemen yang menempel di layar (*sticky*) tidak boleh menutupi fokus, sehingga kolom pencarian yang menempel dinonaktifkan pada ponsel. Teks dan tombol harus tetap terbaca saat tampilan diperbesar atau dibuka pada layar sempit.
 
-## Dashboard
+## 7. Tampilan Dashboard
 
-Header Dashboard menggunakan latar `--canvas` dan H1 halaman. Ringkasan memakai kartu putih dengan label 14px dan nilai 28px atau lebih besar. Gunakan panel berbatas untuk daftar jenis karya dan kartu dokumen. Judul kartu dokumen memakai teks 14px ke atas, uraian singkat 14px, serta border dan radius yang sama antar kartu.
+Bagian atas Dashboard memakai latar `--canvas` dan judul halaman (H1). Ringkasan ditampilkan dalam kartu putih dengan label 14 px dan angka berukuran 28 px atau lebih. Daftar jenis karya dan kartu dokumen ditempatkan dalam panel bergaris tepi. Judul kartu dokumen berukuran minimal 14 px, uraian singkatnya 14 px, dan semua kartu memakai garis tepi serta sudut membulat yang sama.
 
-Tautan internal dan eksternal memiliki target minimal 44px dan fokus yang terlihat. Susun kartu dokumen dua kolom bila ruang cukup, lalu satu kolom di ponsel. Nama file boleh dipatahkan jika melebihi lebar kartu.
+Tautan di dalam maupun ke luar aplikasi memiliki area klik minimal 44 px dan fokus yang terlihat. Kartu dokumen disusun dua kolom jika ruangnya cukup dan satu kolom pada ponsel. Nama berkas boleh dipenggal jika lebih panjang dari lebar kartu.

@@ -1,59 +1,76 @@
 # Interaction Specification
 
-## Pencarian UMM Institutional Repository
+| Keterangan | Isi |
+| --- | --- |
+| Produk | Perbaikan Pencarian UMM Institutional Repository |
+| Versi | 1.1 (6 Desember 2026) |
+| Eksperimen | Eksperimen 2 (PRD + UX Skill) |
+| Dokumen acuan | PRD.md, UX-SPEC.md, DESIGN-SYSTEM.md |
+| Catatan | Penulisan dirapikan pada 18 Desember 2026 tanpa mengubah isi ketentuan |
 
-Versi 1.1 · Eksperimen 2
+## 1. Penyimpanan Kriteria dan Aturan Pencocokan
 
-Referensi: PRD.md, UX-SPEC.md, DESIGN-SYSTEM.md.
+Kriteria yang sudah diterapkan disimpan di URL dengan tujuh parameter, yaitu `q`, `title`, `author`, `yearFrom`, `yearTo`, `program`, dan `type`. Parameter lain diabaikan. Pencocokan dilakukan dengan aturan berikut.
 
-## State dan pencocokan
+1. Spasi di awal dan akhir isian dihapus, lalu huruf dan spasi dinormalisasi.
+2. Semua kata dalam satu isian harus ditemukan.
+3. Semua kriteria digabung dengan syarat "dan" (AND).
+4. Tahun awal dan tahun akhir ikut dihitung (inklusif).
+5. Hasil diurutkan dari tahun terbaru, lalu judul dari A sampai Z.
+6. Data yang dipakai adalah 12 karya yang identik dengan Eksperimen 1.
 
-State diterapkan disimpan dalam URL: `q`, `title`, `author`, `yearFrom`, `yearTo`, `program`, `type`. Parameter lain diabaikan. Trim spasi tepi; normalisasi huruf dan spasi untuk pencocokan. Semua kata dalam satu isian harus ditemukan. Gabungkan kriteria dengan AND. Tahun awal/akhir inklusif. Urutan tahun terbaru, lalu judul A–Z. Gunakan dataset 12 karya yang identik dengan baseline. Tidak ada fuzzy search, ranking baru, atau koreksi otomatis karena algoritma repository di luar cakupan PRD.
+Aplikasi tidak memakai pencarian mirip (*fuzzy search*), peringkat baru, atau koreksi otomatis, karena algoritma repository berada di luar cakupan PRD.
 
-Draft Advanced Search berbeda dari state diterapkan. Membuka form mengisi draft dari URL. Pratinjau menghitung draft secara lokal tanpa mengubah URL, hasil sebelumnya, atau fokus.
+Isian Advanced Search yang belum diterapkan (*draft*) dipisahkan dari kriteria yang sudah diterapkan. Saat form dibuka, isiannya diambil dari URL. Pratinjau menghitung hasil dari isian tersebut secara lokal tanpa mengubah URL, hasil sebelumnya, maupun posisi fokus.
 
-## Tabel tindakan
+## 2. Perilaku Setiap Tindakan
 
 | Tindakan | Perilaku |
 | --- | --- |
-| Cari atau Enter | Ganti q; pertahankan enam kriteria lain; pindah ke hasil |
-| Advanced Search | Buka form berisi kriteria aktif dari halaman saat ini |
-| Terapkan pencarian | Validasi; jika valid masukkan seluruh draft ke URL dan tampilkan hasil |
-| Kosongkan isian | Kosongkan draft dan pratinjau; URL/kriteria semula tetap |
-| Batal | Kembali ke hasil memakai kriteria semula; draft tidak diterapkan |
-| Hapus chip | Hapus kriteria yang dipilih, perbarui URL, daftar dan jumlah |
-| Hapus filter | Hapus seluruh kriteria selain q |
-| Reset pencarian / Lihat semua koleksi | Kosongkan semua kriteria |
-| Lihat detail | Sertakan kriteria pada URL detail |
-| Kembali ke hasil | Pulihkan hasil dengan kriteria yang sama |
-| Browser Back/Forward/reload | Render state dari URL; jangan menampilkan state lama |
+| Cari atau tombol Enter | Mengganti `q`, mempertahankan enam kriteria lain, lalu membuka halaman hasil |
+| Advanced Search | Membuka form yang sudah berisi kriteria aktif dari halaman saat ini |
+| Terapkan pencarian | Memvalidasi isian. Jika valid, seluruh isian dimasukkan ke URL dan hasil ditampilkan |
+| Kosongkan isian | Mengosongkan isian dan pratinjau. URL dan kriteria semula tidak berubah |
+| Batal | Kembali ke hasil dengan kriteria semula tanpa menerapkan isian |
+| Hapus pada penanda kriteria | Menghapus kriteria yang dipilih, lalu memperbarui URL, daftar karya, dan jumlah hasil |
+| Hapus filter | Menghapus semua kriteria selain `q` |
+| Reset pencarian atau Lihat semua koleksi | Mengosongkan semua kriteria |
+| Lihat detail | Membuka detail karya dengan kriteria yang ikut disimpan di URL |
+| Kembali ke hasil | Menampilkan kembali hasil dengan kriteria yang sama |
+| Back, Forward, atau memuat ulang browser | Menampilkan halaman sesuai URL, bukan kondisi lama |
 
-Submit pada URL sama tetap memperbarui hasil dan pengumuman. Semua teks dari isian/URL di-escape sebelum dimasukkan ke HTML. Highlight judul tidak boleh menyisipkan HTML dari pengguna.
+Mengirim pencarian dengan URL yang sama tetap memperbarui hasil dan pengumuman jumlah hasil. Semua teks yang berasal dari isian atau URL di-*escape* sebelum dimasukkan ke HTML. Penanda kata yang cocok pada judul tidak boleh menyisipkan HTML dari pengguna.
 
-## Form dan validasi
+## 3. Form dan Validasi
 
-Ketujuh kolom opsional. Semua kosong menampilkan semua koleksi. Tahun harus tepat empat angka bila diisi; tahun akhir tidak boleh sebelum tahun awal. Program dan jenis karya hanya menerima opsi tersedia; URL dengan nilai asing menghasilkan validasi yang bisa diperbaiki, bukan otomatis diabaikan.
+Ketujuh kolom bersifat opsional. Jika semua kolom kosong, aplikasi menampilkan seluruh koleksi. Aturan validasinya adalah sebagai berikut.
 
-Tampilkan hint permanen serta error inline dengan aria-describedby dan aria-invalid. Validasi saat submit; setelah error muncul, memperbaiki kolom memperbarui error. Jangan memunculkan error agresif ketika pengguna baru mulai mengetik. Pratinjau dengan draft tidak valid menampilkan “Periksa isian” dan tidak mengklaim jumlah hasil sah.
+1. Tahun harus terdiri atas tepat empat angka jika diisi.
+2. Tahun akhir tidak boleh lebih kecil daripada tahun awal.
+3. Program studi dan jenis karya hanya menerima pilihan yang tersedia. Nilai asing dari URL ditampilkan sebagai kesalahan yang dapat diperbaiki, bukan diabaikan secara diam-diam.
 
-Input lain tetap tersimpan saat validasi gagal. Fokus kolom salah pertama saat submit. Error summary menggunakan role alert. Hindari rerender seluruh form ketika mengetik; hanya perbarui area pratinjau dan error yang diperlukan.
+Petunjuk pengisian selalu terlihat, dan pesan kesalahan ditampilkan di bawah kolom dengan atribut `aria-describedby` dan `aria-invalid`. Validasi dijalankan saat form dikirim. Setelah pesan kesalahan muncul, pesan tersebut diperbarui ketika pengguna memperbaiki isian. Pesan kesalahan tidak muncul ketika pengguna baru mulai mengetik. Jika isian tidak valid, pratinjau menampilkan teks "Periksa isian" dan tidak menampilkan jumlah hasil.
 
-## Loading dan kegagalan
+Isian lain tetap tersimpan ketika validasi gagal, dan fokus berpindah ke kolom salah yang pertama. Ringkasan kesalahan memakai `role="alert"`. Form tidak digambar ulang seluruhnya saat pengguna mengetik. Bagian yang diperbarui hanya pratinjau dan pesan kesalahan yang diperlukan.
 
-Dataset dibaca dari `data.json` lokal melalui fetch. Selama memuat, tampilkan teks “Memuat koleksi…” dengan status dan aria-busy. Tidak ada penundaan buatan. Setelah berhasil, tampilkan jumlah yang benar. Jika fetch gagal atau format data tidak sesuai, tampilkan “Koleksi belum dapat dimuat” dan **Coba lagi**. Pertahankan URL agar retry memulihkan pencarian yang sama. Jangan mengubah kegagalan menjadi “0 hasil”.
+## 4. Memuat Data dan Kegagalan
 
-## Hasil kosong
+Data koleksi dibaca dari berkas lokal `data.json` melalui `fetch`. Selama data dimuat, aplikasi menampilkan teks "Memuat koleksi…" dengan status dan atribut `aria-busy`, tanpa penundaan buatan. Setelah berhasil, jumlah hasil ditampilkan dengan benar.
 
-Tampilkan “Belum ada hasil yang sesuai”, konteks saat ini, saran periksa ejaan/perluas kata kunci, dan tindakan pemulihan. Hapus filter hanya tampil bila ada filter. Tidak perlu mengubah algoritma pencarian untuk menyelesaikan typo pengguna.
+Jika data gagal dimuat atau formatnya tidak sesuai, aplikasi menampilkan pesan "Koleksi belum dapat dimuat" dan tombol Coba lagi. URL tetap dipertahankan agar tombol Coba lagi memulihkan pencarian yang sama. Kegagalan memuat tidak boleh ditampilkan sebagai "0 hasil".
 
-## Navigasi dan aksesibilitas
+## 5. Hasil Kosong
 
-Setiap halaman memiliki satu H1 dan fokus konten utama setelah perubahan rute. Pengumuman aria-live memberi jumlah hasil atau nama halaman. Aksi hapus chip memulihkan fokus ke kriteria berikutnya atau judul hasil agar keyboard tidak kehilangan posisi. Seluruh fungsi dapat dipakai dengan Tab dan Enter; tombol native mendukung Space.
+Jika tidak ada karya yang cocok, aplikasi menampilkan pesan "Belum ada hasil yang sesuai", kata kunci dan kriteria yang sedang dipakai, saran untuk memeriksa ejaan atau memperluas kata kunci, serta tombol untuk memulihkan pencarian. Tombol Hapus filter hanya muncul jika ada filter yang aktif. Algoritma pencarian tidak diubah untuk menangani salah ketik.
 
-Header menu aktif mengikuti halaman. Kolom pencarian tetap berlabel Kata kunci. URL internal tidak memakai tab baru. Halaman/rute atau ID karya yang tidak ada menampilkan pesan dan tautan pulang, bukan halaman kosong.
+## 6. Navigasi dan Aksesibilitas
 
-## Dashboard
+Setiap halaman memiliki satu H1, dan fokus berpindah ke konten utama setelah halaman berganti. Pengumuman `aria-live` menyampaikan jumlah hasil atau nama halaman. Setelah sebuah penanda kriteria dihapus, fokus berpindah ke kriteria berikutnya atau ke judul hasil agar pengguna keyboard tidak kehilangan posisi. Seluruh fungsi dapat dipakai dengan tombol Tab dan Enter, dan tombol bawaan HTML juga dapat ditekan dengan Spasi.
 
-Menu Dashboard membuka `#/dashboard`, menandai menu aktif, dan memakai aturan fokus halaman yang sama. Hitung ringkasan dari dataset yang telah dimuat. Saat koleksi kosong, jumlah bernilai nol dan rentang tahun menampilkan “Belum ada”. State memuat dan gagal memuat mengikuti aturan yang sama dengan halaman lain.
+Menu aktif pada header mengikuti halaman yang sedang dibuka. Kolom pencarian tetap berlabel Kata kunci. Tautan di dalam aplikasi tidak dibuka di tab baru. Alamat halaman atau ID karya yang tidak tersedia menampilkan pesan dan tautan untuk kembali, bukan halaman kosong.
 
-Tautan jenis karya membuka `#/hasil` dengan satu kriteria `type` yang dipilih. Akses ke semua koleksi dan Advanced Search memulai pencarian dengan kriteria kosong. Kembali dan refresh membaca rute dari URL. Tautan keenam dokumen, Change log, dan hasil pengujian mengarah ke file versi berjalan di repo GitHub Eksperimen 2.
+## 7. Perilaku Dashboard
+
+Menu Dashboard membuka `#/dashboard`, menandai menu tersebut sebagai aktif, dan memakai aturan fokus yang sama dengan halaman lain. Ringkasan dihitung dari data yang sudah dimuat. Jika koleksi kosong, semua jumlah bernilai nol dan rentang tahun menampilkan teks "Belum ada". Kondisi memuat dan gagal memuat mengikuti aturan yang sama dengan halaman lain.
+
+Tautan jenis karya membuka `#/hasil` dengan satu kriteria `type` sesuai pilihan. Akses ke semua koleksi dan ke Advanced Search dimulai dengan kriteria kosong. Tombol Back dan muat ulang membaca halaman dari URL. Tautan keenam dokumen, Change log, dan Hasil pengujian mengarah ke berkas versi terbaru di repository GitHub Eksperimen 2.

@@ -1,267 +1,286 @@
-# Eksperimen 2 · PRD + UX Skill
+# Eksperimen 2: PRD + UX Skill
 
-Pencarian UMM Institutional Repository untuk Eksperimen B (UX-Driven) mata kuliah Rekayasa Interaksi. Aplikasi dibangun oleh AI coding agent dari PRD yang sama dengan Eksperimen 1, ditambah UX Skill (empat spesifikasi UX) dan AGENTS.md. Versi terbaru (1.1) mencakup beranda, Dashboard, hasil pencarian, Advanced Search, dan detail karya. Label **Advanced Search** dan font **DM Sans** mengikuti revisi pengguna.
+Repository ini berisi prototipe perbaikan pencarian UMM Institutional Repository untuk tugas mata kuliah Rekayasa Interaksi. Pada Eksperimen 2, aplikasi dibangun oleh AI coding agent dari PRD yang sama dengan Eksperimen 1, ditambah lima dokumen UX Skill, yaitu ACCEPTANCE-CRITERIA.md, AGENTS.md, DESIGN-SYSTEM.md, INTERACTION-SPEC.md, dan UX-SPEC.md. Hasilnya dibandingkan dengan Eksperimen 1 yang hanya memakai PRD.
 
-| Yang ditunjukkan | Tautan |
+Versi terbaru adalah versi 1.1. Aplikasi terdiri atas halaman beranda, Dashboard, hasil pencarian, Advanced Search, dan detail karya.
+
+- Website: https://mecaaww.github.io/rekayasa-interaksi-eksperimen-2-umm/
+- Repository Eksperimen 1 (PRD Only): https://github.com/mecaaww/rekayasa-interaksi-eksperimen-1-umm
+
+## Daftar Isi
+
+1. [Product Requirements Document (PRD)](#1-product-requirements-document-prd)
+2. [Changelog](#2-changelog)
+3. [Dokumen UX Skill](#3-dokumen-ux-skill)
+4. [File Proyek](#4-file-proyek)
+5. [Link Website](#5-link-website)
+6. [Perbandingan PRD Only dan PRD + UX Skill](#6-perbandingan-prd-only-dan-prd--ux-skill)
+7. [Menjalankan di Komputer](#7-menjalankan-di-komputer)
+8. [Pengujian](#8-pengujian)
+9. [Batasan](#9-batasan)
+
+Bagian 1 sampai 6 berisi kelengkapan yang diminta pada tugas, yaitu PRD dalam bentuk README, CHANGELOG.md, kelima dokumen UX Skill, file proyek, link website, dan perbandingan antara PRD Only dengan PRD + UX Skill.
+
+## 1. Product Requirements Document (PRD)
+
+Isi bagian ini sama dengan berkas [PRD.md](PRD.md). Kebutuhan produknya sama dengan Eksperimen 1. Perbedaannya hanya pada keterangan eksperimen, isi Dashboard, dan batas implementasi.
+
+| Keterangan | Isi |
 | --- | --- |
-| Repo GitHub | [mecaaww/rekayasa-interaksi-eksperimen-2-umm](https://github.com/mecaaww/rekayasa-interaksi-eksperimen-2-umm), terpisah dari repo Eksperimen 1 (PRD Only) [mecaaww/rekayasa-interaksi-eksperimen-1-umm](https://github.com/mecaaww/rekayasa-interaksi-eksperimen-1-umm) |
-| PRD | [Product Requirements Document](#product-requirements-document) di README ini |
-| Changelog | [CHANGELOG.md](CHANGELOG.md) |
-| ACCEPTANCE-CRITERIA.md | [ACCEPTANCE-CRITERIA.md](ACCEPTANCE-CRITERIA.md) |
-| AGENTS.md | [AGENTS.md](AGENTS.md) |
-| DESIGN-SYSTEM.md | [DESIGN-SYSTEM.md](DESIGN-SYSTEM.md) |
-| INTERACTION-SPEC.md | [INTERACTION-SPEC.md](INTERACTION-SPEC.md) |
-| UX-SPEC.md | [UX-SPEC.md](UX-SPEC.md) |
-| Project | [dist/](dist/) untuk aplikasi, [tests/](tests/) untuk pengujian, penjelasan di bagian [Project file](#project-file) |
-| Link website | **https://mecaaww.github.io/rekayasa-interaksi-eksperimen-2-umm/** ([Dashboard](https://mecaaww.github.io/rekayasa-interaksi-eksperimen-2-umm/#/dashboard)) |
-| Perbandingan PRD Only dengan PRD + UX Skill | Bagian [Perbandingan](#perbandingan-prd-only-dan-prd--ux-skill) di README ini |
+| Produk | Perbaikan Pencarian UMM Institutional Repository |
+| Versi | Kebutuhan produk 1.2, dokumentasi Eksperimen 2 versi 1.1 |
+| Eksperimen | Eksperimen 2 (PRD + UX Skill) |
+| Tanggal revisi | 6 Desember 2026 |
+| Catatan | Penulisan dirapikan pada 18 Desember 2026 tanpa mengubah isi kebutuhan |
 
-## UX Skill
+### 1.1 Tujuan dan Pengguna
 
-Empat dokumen berikut merinci PRD menjadi spesifikasi pengalaman, tampilan, interaksi, dan pengujian. Strukturnya mengikuti contoh dokumentasi lengkap dari dosen, sedangkan isinya ditulis khusus untuk repository UMM. Versi 1.0 ditetapkan pada commit `aac6293` sebelum kode aplikasi ditulis. Versi 1.1 menambahkan Dashboard pada commit `4266aec` sebelum kode Dashboard dibuat.
+Mahasiswa menggunakan UMM Institutional Repository untuk mencari referensi tugas akhir. Perbaikan ini bertujuan agar mahasiswa dapat memulai pencarian dengan mudah, mengganti kata kunci langsung dari halaman hasil, dan mempersempit hasil melalui Advanced Search yang mudah dipahami.
 
-| Dokumen | Isi |
-| --- | --- |
-| [UX-SPEC.md](UX-SPEC.md) | Tujuan dan dasar pengguna, struktur informasi, spesifikasi halaman, alur utama, responsif dan aksesibilitas |
-| [DESIGN-SYSTEM.md](DESIGN-SYSTEM.md) | Token warna, tipografi DM Sans, spasi dan layout, komponen dan state, aturan aksesibilitas visual, tampilan Dashboard |
-| [INTERACTION-SPEC.md](INTERACTION-SPEC.md) | State dan pencocokan, tabel tindakan, form dan validasi, loading dan kegagalan, hasil kosong, navigasi, perilaku Dashboard |
-| [ACCEPTANCE-CRITERIA.md](ACCEPTANCE-CRITERIA.md) | Kriteria teknis T01–T23, kriteria uji responden U01–U04, pelaporan rilis |
+Riset pada WS 5 sampai WS 7 menemukan tiga hambatan. R1 harus kembali ke halaman sebelumnya untuk mencari ulang. R2 kesulitan memahami beberapa kolom Advanced Search. R3 kesulitan menemukan cara memulai pencarian dan menentukan tindakan setelah hasil muncul.
 
-[AGENTS.md](AGENTS.md) berisi instruksi kerja untuk AI coding agent: dokumen yang wajib dibaca, cara bekerja, batas cakupan, dan penyelesaian.
+### 1.2 Dasar Penyusunan
 
-## Perbandingan PRD Only dan PRD + UX Skill
+PRD ini disusun dari WS 3 (User dan Stakeholder), WS 5 (User Interview versi revisi), WS 6 (Empathy Map dan Persona), WS 7 (User Journey), serta pemetaan kebutuhan dan User Stories pada WS 8.
 
-Kedua eksperimen memakai produk, kebutuhan UX01–UX07, data 12 karya contoh, label, font, dan teknologi yang sama. Hasil pencarian keduanya identik pada 16.800 kombinasi pencarian. Perbedaannya terletak pada dokumen input dan hasil implementasi berikut.
+### 1.3 Cakupan dan Prioritas
 
-| Aspek | Eksperimen 1 · PRD Only | Eksperimen 2 · PRD + UX Skill |
+Cakupan perbaikan meliputi halaman awal, halaman hasil, dan formulir Advanced Search. Akses ke detail karya disertakan untuk mendukung tindakan dari halaman hasil. Perubahan akun, unggah karya, dan algoritma pencarian berada di luar cakupan.
+
+Pencarian ulang dari halaman hasil (UX01) menjadi fokus pertama karena hambatan ini dialami oleh R1 dan R3. UX02, UX03, UX04, dan UX06 mendukung alur utama, sedangkan UX05 merupakan kebutuhan pendukung. UX07 ditambahkan pada revisi 1.2.
+
+| Kode | Kebutuhan | Prioritas |
 | --- | --- | --- |
-| Dokumen input | PRD.md | PRD.md, UX-SPEC, DESIGN-SYSTEM, INTERACTION-SPEC, ACCEPTANCE-CRITERIA, AGENTS |
-| Aturan tampilan | Diputuskan agen saat implementasi | Token warna dan komponen ditetapkan di DESIGN-SYSTEM sebelum kode |
-| Aturan interaksi | Diterjemahkan langsung dari kebutuhan PRD | Draft, Batal, hapus kriteria, URL, dan fokus dirinci di INTERACTION-SPEC sebelum kode |
-| Form Advanced Search | Label, petunjuk, dan penerapan kriteria | Form dikelompokkan, dengan pratinjau jumlah hasil dan kriteria draft |
-| Kriteria aktif | Ringkasan kriteria dengan tindakan ubah dan reset | Ringkasan berupa chip yang bisa dihapus satu per satu |
-| Status pencarian | Hasil, kondisi kosong, dan validasi tahun | Membedakan loading, gagal muat dengan coba lagi, isian tidak valid, dan hasil kosong |
-| Dashboard | Ringkasan koleksi dan satu dokumen masukan (PRD) | Ringkasan koleksi dan enam dokumen masukan |
-| Verifikasi teknis | 10 tes logika, 16 pemeriksaan browser | 12 tes logika, 22 pemeriksaan browser, kontrol data dan hasil, 22 pasangan warna |
-| Uji usability dengan responden | Dilaporkan pada Worksheet 13 | Dilaporkan pada Worksheet 13 |
+| UX01 | Pencarian ulang dari halaman hasil | P1, fokus pertama |
+| UX02 | Akses pencarian awal | P1, tinggi |
+| UX03 | Petunjuk isian Advanced Search | P1, tinggi |
+| UX04 | Penyesuaian kriteria pencarian | P1, tinggi |
+| UX05 | Konteks hasil pencarian | P2, sedang |
+| UX06 | Tindakan setelah hasil muncul | P1, tinggi |
+| UX07 | Dashboard | P2, sedang |
 
-Jumlah tes berbeda karena cakupan spesifikasinya berbeda, sehingga angka tersebut bukan skor kualitas yang bisa dibandingkan langsung. Eksperimen 2 dikerjakan setelah Eksperimen 1 oleh agen yang sama, sehingga perbedaan hasil tidak bisa dianggap hanya berasal dari jumlah dokumen. Rincian lengkap ada di [catatan/PERBANDINGAN-A-B.md](catatan/PERBANDINGAN-A-B.md).
+### 1.4 Alur yang Diusulkan
 
----
+1. Pencarian awal: pengguna membuka halaman awal, memasukkan kata kunci, memilih Cari, lalu meninjau hasil.
+2. Pencarian ulang: dari halaman hasil, pengguna mengganti kata kunci, memilih Cari, lalu meninjau hasil terbaru.
+3. Advanced Search: dari halaman hasil, pengguna membuka Advanced Search, mengisi kriteria, menerapkannya, meninjau hasil, lalu mengubah kriteria bila perlu.
 
-## Product Requirements Document
+### 1.5 Kebutuhan Produk
 
-Perbaikan Pencarian UMM Institutional Repository
+#### UX01 Pencarian Ulang dari Halaman Hasil
 
-**Versi:** kebutuhan produk 1.2, dokumentasi B 1.1
+| Aspek | Keterangan |
+| --- | --- |
+| Prioritas | P1, fokus pertama |
+| Kebutuhan pengguna | Pengguna membutuhkan cara mengganti kata kunci tanpa kembali ke halaman sebelumnya agar pencarian ulang lebih praktis. |
+| Fungsi yang diusulkan | Sistem menyediakan kolom kata kunci dan tombol Cari pada halaman hasil untuk menjalankan pencarian ulang. |
+| Kriteria penerimaan | Pengguna dapat mencari dengan kata kunci baru dari halaman hasil tanpa kembali ke halaman awal atau meminta arahan fasilitator. |
 
-**Eksperimen:** 2 / B, dokumentasi lengkap
+#### UX02 Akses Pencarian Awal
 
-**Tanggal revisi:** 6 Desember 2026
+| Aspek | Keterangan |
+| --- | --- |
+| Prioritas | P1, tinggi |
+| Kebutuhan pengguna | Pengguna membutuhkan kejelasan tempat memulai pencarian agar dapat bertindak tanpa menebak fungsi elemen halaman. |
+| Fungsi yang diusulkan | Sistem menampilkan akses pencarian utama dengan label Kata kunci dan Cari yang konsisten. |
+| Kriteria penerimaan | Pengguna dapat mengenali tempat memasukkan kata kunci dan memulai pencarian tanpa membuka menu yang tidak terkait atau meminta arahan. |
 
-### Tujuan dan pengguna
+#### UX03 Petunjuk Isian Advanced Search
 
-Mahasiswa menggunakan UMM Institutional Repository untuk mencari referensi tugas akhir. Perbaikan ini bertujuan agar mereka dapat memulai pencarian dengan mudah, mengganti kata kunci langsung dari halaman hasil, serta mempersempit hasil melalui Advanced Search yang mudah dipahami.
+| Aspek | Keterangan |
+| --- | --- |
+| Prioritas | P1, tinggi |
+| Kebutuhan pengguna | Pengguna membutuhkan pemahaman tentang fungsi dan cara mengisi setiap kolom agar dapat memasukkan kriteria dengan yakin. |
+| Fungsi yang diusulkan | Sistem menyediakan label, penjelasan, contoh, dan status wajib atau opsional pada setiap kolom Advanced Search. |
+| Kriteria penerimaan | Pengguna dapat menjelaskan fungsi kolom dan mengisinya sesuai petunjuk tanpa arahan. Petunjuk tetap terbaca saat pengguna mengetik. |
 
-Dalam riset WS 5–7, R1 harus kembali ke halaman sebelumnya untuk mencari ulang. R2 kesulitan memahami beberapa kolom Advanced Search. R3 kesulitan menemukan cara memulai pencarian dan menentukan tindakan setelah hasil muncul.
+#### UX04 Penyesuaian Kriteria Pencarian
 
-### Cakupan dan prioritas
+| Aspek | Keterangan |
+| --- | --- |
+| Prioritas | P1, tinggi |
+| Kebutuhan pengguna | Pengguna membutuhkan arahan untuk mempersempit dan menyesuaikan pencarian agar hasil sesuai dengan kebutuhan referensi. |
+| Fungsi yang diusulkan | Sistem menyediakan akses ke Advanced Search, petunjuk pengisian, tombol Terapkan pencarian, dan tombol Ubah kriteria. |
+| Kriteria penerimaan | Dari halaman hasil, pengguna dapat menemukan Advanced Search, menerapkan kriteria sesuai skenario, lalu mengubahnya tanpa arahan. |
 
-Cakupan meliputi halaman awal, halaman hasil, dan formulir Advanced Search. Akses ke detail karya mendukung tindakan dari halaman hasil. Perubahan akun, unggah karya, dan algoritma pencarian berada di luar cakupan perbaikan ini.
+#### UX05 Konteks Hasil Pencarian
 
-Pencarian ulang dari halaman hasil (UX01) menjadi fokus pertama karena hambatan ini muncul pada R1 dan R3. UX02, UX03, UX04, dan UX06 mendukung alur utama. Konteks hasil (UX05) merupakan kebutuhan pendukung.
+| Aspek | Keterangan |
+| --- | --- |
+| Prioritas | P2, sedang |
+| Kebutuhan pengguna | Pengguna membutuhkan konteks pencarian yang jelas untuk memahami hasil dan menentukan penyesuaian. |
+| Fungsi yang diusulkan | Sistem menampilkan kata kunci atau kriteria yang sedang aktif pada halaman hasil dan memperbaruinya setelah pencarian berubah. |
+| Kriteria penerimaan | Pengguna dapat menyebutkan kata kunci atau kriteria aktif dengan benar, baik setelah pencarian awal maupun setelah pencarian diubah. |
 
-### Alur yang diusulkan
+#### UX06 Tindakan setelah Hasil Muncul
 
-Pencarian awal. Halaman awal → masukkan kata kunci → pilih Cari → tinjau hasil.
-
-Pencarian ulang. Halaman hasil → ganti kata kunci → pilih Cari → tinjau hasil terbaru.
-
-Advanced Search. Halaman hasil → buka Advanced Search → isi kriteria → terapkan → tinjau hasil → ubah kriteria bila perlu.
-
-### Dasar penyusunan
-
-WS 3 User dan Stakeholder, WS 5 User Interview versi revisi, WS 6 Empathy Map dan Persona, WS 7 User Journey, serta pemetaan kebutuhan dan User Stories di WS 8.
-
-### Kebutuhan produk
-
-#### UX01 Pencarian ulang dari halaman hasil
-
-**Prioritas.** P1 Fokus pertama
-
-**Kebutuhan pengguna.** Pengguna membutuhkan cara mengganti kata kunci tanpa kembali ke halaman sebelumnya agar pencarian ulang lebih praktis.
-
-**Fungsi yang diusulkan.** Sistem menyediakan kolom kata kunci dan tindakan Cari pada halaman hasil untuk menjalankan pencarian ulang.
-
-**Kriteria penerimaan.** Pengguna dapat mencari dengan kata kunci baru dari halaman hasil tanpa kembali ke halaman awal atau meminta arahan fasilitator.
-
-#### UX02 Akses pencarian awal
-
-**Prioritas.** P1 Tinggi
-
-**Kebutuhan pengguna.** Pengguna membutuhkan kejelasan tempat memulai pencarian agar dapat bertindak tanpa menebak fungsi elemen halaman.
-
-**Fungsi yang diusulkan.** Sistem menampilkan akses pencarian utama dengan label Kata kunci dan Cari yang konsisten.
-
-**Kriteria penerimaan.** Pengguna dapat mengenali tempat memasukkan kata kunci dan memulai pencarian tanpa membuka menu yang tidak terkait atau meminta arahan.
-
-#### UX03 Petunjuk isian Advanced Search
-
-**Prioritas.** P1 Tinggi
-
-**Kebutuhan pengguna.** Pengguna membutuhkan pemahaman fungsi dan cara mengisi kolom agar dapat memasukkan kriteria dengan yakin.
-
-**Fungsi yang diusulkan.** Sistem menyediakan label, penjelasan, contoh, dan status wajib atau opsional pada tiap kolom Advanced Search.
-
-**Kriteria penerimaan.** Pengguna dapat menjelaskan fungsi kolom dan mengisinya sesuai petunjuk tanpa arahan. Petunjuk tetap terbaca saat pengguna mengetik.
-
-### Kebutuhan produk lanjutan
-
-#### UX04 Penyesuaian kriteria pencarian
-
-**Prioritas.** P1 Tinggi
-
-**Kebutuhan pengguna.** Pengguna membutuhkan arah untuk mempersempit dan menyesuaikan pencarian agar hasil sesuai kebutuhan referensi.
-
-**Fungsi yang diusulkan.** Sistem menyediakan akses Advanced Search, petunjuk, tindakan Terapkan pencarian, dan Ubah kriteria.
-
-**Kriteria penerimaan.** Dari halaman hasil, pengguna dapat menemukan Advanced Search, menerapkan kriteria sesuai skenario, lalu mengubahnya tanpa arahan.
-
-#### UX05 Konteks hasil pencarian
-
-**Prioritas.** P2 Sedang
-
-**Kebutuhan pengguna.** Pengguna membutuhkan konteks pencarian yang jelas untuk memahami hasil dan menentukan penyesuaian.
-
-**Fungsi yang diusulkan.** Sistem menampilkan kata kunci atau kriteria aktif pada hasil dan memperbaruinya setelah pencarian berubah.
-
-**Kriteria penerimaan.** Pengguna dapat menyebutkan kata kunci atau kriteria aktif secara benar setelah pencarian awal dan setelah perubahan pencarian.
-
-#### UX06 Tindakan setelah hasil muncul
-
-**Prioritas.** P1 Tinggi
-
-**Kebutuhan pengguna.** Pengguna membutuhkan kejelasan pilihan langkah setelah hasil muncul agar dapat melanjutkan sesuai tujuan.
-
-**Fungsi yang diusulkan.** Sistem menyediakan label tindakan melihat detail, mencari ulang, dan Advanced Search pada halaman hasil.
-
-**Kriteria penerimaan.** Pengguna dapat memilih tindakan yang sesuai skenario pada halaman hasil tanpa mencoba menu yang tidak terkait atau meminta arahan.
+| Aspek | Keterangan |
+| --- | --- |
+| Prioritas | P1, tinggi |
+| Kebutuhan pengguna | Pengguna membutuhkan kejelasan pilihan langkah setelah hasil muncul agar dapat melanjutkan sesuai tujuan. |
+| Fungsi yang diusulkan | Sistem menyediakan label tindakan untuk melihat detail, mencari ulang, dan membuka Advanced Search pada halaman hasil. |
+| Kriteria penerimaan | Pengguna dapat memilih tindakan yang sesuai skenario pada halaman hasil tanpa mencoba menu yang tidak terkait atau meminta arahan. |
 
 #### UX07 Dashboard
 
-**Prioritas.** P2, ditambahkan atas permintaan pengguna setelah rilis awal.
+| Aspek | Keterangan |
+| --- | --- |
+| Prioritas | P2, ditambahkan atas permintaan pengguna setelah rilis awal |
+| Kebutuhan pengguna | Pengguna ingin melihat ringkasan koleksi dan membuka dokumentasi eksperimen dari satu halaman. |
+| Fungsi yang diusulkan | Menu Dashboard membuka halaman yang menampilkan jumlah karya contoh, jumlah program studi, rentang tahun, dan jumlah karya per jenis. Setiap jenis karya dapat dipilih untuk membuka hasil dengan filter yang sesuai. Halaman ini juga menyediakan akses ke Koleksi, Advanced Search, dan keenam dokumen masukan Eksperimen 2 versi terbaru di GitHub. Tautan Change log dan Hasil pengujian ditempatkan pada bagian riwayat pengerjaan. |
+| Kriteria penerimaan | Ringkasan sesuai dengan data contoh, navigasi dan tautan dokumen dapat dipakai dengan keyboard, dan tampilan tetap terbaca pada lebar layar 320 px. Bagian dokumen masukan menampilkan enam dokumen. |
 
-**Kebutuhan pengguna.** Pengguna ingin melihat ringkasan koleksi dan membuka dokumentasi eksperimen dari satu halaman.
+### 1.6 Ketentuan Label dan Font
 
-**Fungsi yang diusulkan.** Menu **Dashboard** membuka halaman dengan jumlah karya contoh, jumlah program studi, rentang tahun, dan jumlah karya per jenis. Jenis karya dapat dipilih untuk membuka hasil dengan filter yang sesuai. Sediakan akses ke Koleksi, Advanced Search, dan keenam dokumen masukan Eksperimen 2 versi berjalan di GitHub. Tautan Change log dan Hasil pengujian berada di area riwayat pengerjaan.
+Bagian pencarian dengan kriteria tambahan memakai label Advanced Search pada navigasi, tautan, tombol akses, breadcrumb, dan judul bagian. Label ini menggantikan label Pencarian lanjutan. Tombol Cari, Terapkan pencarian, Ubah kriteria, dan Lihat detail tetap memakai nama tersebut.
 
-**Kriteria penerimaan.** Ringkasan sesuai dengan data contoh, navigasi dan tautan dokumen dapat dipakai dengan keyboard, serta tampilan terbaca pada lebar 320 px. Bagian dokumen masukan menampilkan enam dokumen.
+Seluruh teks antarmuka memakai font DM Sans, termasuk judul beranda, judul bagian, judul hasil, judul detail karya, label, isi, dan tombol. Font ini sama dengan font judul karya pada daftar hasil yang dijadikan contoh oleh pengguna. Font cadangannya adalah Arial dan sans-serif. Times New Roman dan font serif lainnya tidak digunakan. Ukuran dan ketebalan teks boleh berbeda untuk menjaga hierarki dan keterbacaan di desktop maupun ponsel.
 
-### Ketentuan label dan font
+### 1.7 Batas Implementasi
 
-Bagian pencarian dengan kriteria tambahan menggunakan label **Advanced Search** pada navigasi, tautan, tombol akses, breadcrumb, dan judul bagiannya. Label ini menggantikan Pencarian lanjutan. Tindakan **Cari**, **Terapkan pencarian**, **Ubah kriteria**, dan **Lihat detail** tetap memakai istilah tersebut.
+Hasil yang diharapkan berupa prototipe web dengan halaman beranda, Dashboard, hasil pencarian, Advanced Search, dan detail karya. Koleksi memakai data contoh yang diberi penanda.
 
-Seluruh teks antarmuka menggunakan **DM Sans**, termasuk judul beranda, judul bagian, judul hasil, judul detail karya, label, isi, dan tombol. Font ini sama dengan font judul karya pada daftar hasil yang dijadikan contoh oleh pengguna. Font cadangan adalah Arial dan sans-serif. Tidak menggunakan Times New Roman atau font serif lainnya. Ukuran dan bobot teks boleh berbeda untuk menjaga hierarki dan keterbacaan pada desktop serta ponsel.
+Rilis pembanding pada tag `eksperimen-2-v1` memakai kebutuhan UX01–UX06 yang sama dengan Eksperimen 1 versi 1.1. Kebutuhan UX07 berlaku mulai revisi ini. Pada Eksperimen 2, kebutuhan dalam PRD ini dirinci lebih lanjut oleh UX-SPEC.md, DESIGN-SYSTEM.md, INTERACTION-SPEC.md, ACCEPTANCE-CRITERIA.md, dan AGENTS.md.
 
-### Batas implementasi eksperimen
+## 2. Changelog
 
-Hasil berupa prototipe web dengan beranda, Dashboard, hasil pencarian, Advanced Search, dan detail karya. Koleksi menggunakan data contoh yang diberi penanda.
+Riwayat perubahan lengkap beserta tanggal dan jamnya dicatat di [CHANGELOG.md](CHANGELOG.md). Ringkasannya adalah sebagai berikut.
 
-Rilis pembanding pada tag `eksperimen-2-v1` memakai kebutuhan UX01–UX06 yang sama dengan Eksperimen 1 versi 1.1. UX07 berlaku mulai revisi ini. Kebutuhan di Eksperimen 2 diperinci oleh UX-SPEC.md, DESIGN-SYSTEM.md, INTERACTION-SPEC.md, ACCEPTANCE-CRITERIA.md, dan AGENTS.md.
+| Versi | Tanggal | Perubahan utama |
+| --- | --- | --- |
+| 1.0 | 17 November 2026 | Enam dokumen masukan ditetapkan sebelum kode ditulis, lalu aplikasi dibangun dan diuji dengan kriteria T01–T20 |
+| 1.1 | 6 Desember 2026 | Keenam dokumen direvisi untuk kebutuhan UX07, lalu halaman Dashboard dibuat dan diuji dengan kriteria T21–T23 |
+| Dokumentasi | 12–18 Desember 2026 | README dan CHANGELOG dibuat, website dipublikasikan melalui GitHub Pages, branch `main` disamakan dengan versi terbaru, dan penulisan dokumen dirapikan |
 
----
+Versi 1.0 tersimpan pada tag `eksperimen-2-v1`, sedangkan versi 1.1 tersimpan pada branch `main`.
 
-## Project file
+## 3. Dokumen UX Skill
 
-Aplikasi ini adalah aplikasi web statis yang ditulis dengan HTML, CSS, dan JavaScript (ES modules) tanpa framework, ditambah server lokal Node.js untuk menjalankannya di komputer. Proyek ini tidak memakai PHP maupun server database. Sesuai batas PRD, prototipe tidak terhubung ke database UMM; 12 karya contoh disimpan di `dist/data.json`.
+Lima dokumen berikut merinci PRD menjadi ketentuan pengalaman pengguna, tampilan, interaksi, pengujian, dan cara kerja AI coding agent. Strukturnya mengikuti contoh dokumentasi dari dosen, sedangkan isinya disusun khusus untuk repository UMM. Versi 1.0 ditetapkan pada commit `aac6293` sebelum kode aplikasi ditulis. Versi 1.1 ditetapkan pada commit `4266aec` sebelum kode Dashboard dibuat.
 
-| File | Fungsi |
+| No. | Dokumen | Isi |
+| --- | --- | --- |
+| 1 | [ACCEPTANCE-CRITERIA.md](ACCEPTANCE-CRITERIA.md) | Kriteria teknis T01–T23, kriteria uji responden U01–U04, dan cara melaporkan hasil |
+| 2 | [AGENTS.md](AGENTS.md) | Instruksi kerja untuk AI coding agent, yaitu dokumen yang wajib dibaca, langkah kerja, batas cakupan, dan hasil akhir yang harus diserahkan |
+| 3 | [DESIGN-SYSTEM.md](DESIGN-SYSTEM.md) | Warna, tipografi DM Sans, spasi, tata letak, komponen, aksesibilitas visual, dan tampilan Dashboard |
+| 4 | [INTERACTION-SPEC.md](INTERACTION-SPEC.md) | Penyimpanan kriteria, perilaku setiap tombol, validasi form, kondisi memuat dan gagal, hasil kosong, navigasi, dan perilaku Dashboard |
+| 5 | [UX-SPEC.md](UX-SPEC.md) | Dasar pengguna, struktur informasi, isi setiap halaman, alur utama, tampilan responsif, dan aksesibilitas |
+
+## 4. File Proyek
+
+Aplikasi ini berupa website statis yang ditulis dengan HTML, CSS, dan JavaScript (ES modules) tanpa framework. Proyek ini tidak memakai PHP maupun database. Sesuai batas pada PRD, prototipe tidak terhubung ke database UMM. Sebagai gantinya, 12 data karya contoh disimpan dalam berkas `dist/data.json`. Server lokal Node.js disediakan hanya untuk menjalankan aplikasi di komputer.
+
+| Lokasi | Isi |
 | --- | --- |
 | [dist/index.html](dist/index.html) | Kerangka halaman, navigasi, dan footer |
-| [dist/app.js](dist/app.js) | Pengendali state dan rute halaman |
-| [dist/core/model.js](dist/core/model.js) | Pencocokan, validasi, dan pembacaan kriteria dari URL |
-| [dist/ui/components.js](dist/ui/components.js) | Komponen UI: kotak pencarian, chip, kartu karya, form |
-| [dist/ui/pages.js](dist/ui/pages.js) | Halaman beranda, hasil, Advanced Search, dan detail |
+| [dist/app.js](dist/app.js) | Pengatur kondisi aplikasi dan perpindahan halaman |
+| [dist/core/model.js](dist/core/model.js) | Fungsi pencocokan, validasi, dan pembacaan kriteria dari URL |
+| [dist/ui/components.js](dist/ui/components.js) | Komponen tampilan, seperti kotak pencarian, penanda kriteria, kartu karya, dan form |
+| [dist/ui/pages.js](dist/ui/pages.js) | Halaman beranda, hasil, Advanced Search, dan detail karya |
 | [dist/ui/dashboard.js](dist/ui/dashboard.js) | Halaman Dashboard |
-| [dist/data.json](dist/data.json) | Data 12 karya contoh (pengganti database) |
-| [dist/styles.css](dist/styles.css) | Token desain, tampilan, dan tata letak responsif |
-| [server.mjs](server.mjs) | Server lokal |
-| [tests/](tests/) | Tes logika, browser, warna, serta kontrol dataset dan hasil |
+| [dist/data.json](dist/data.json) | Data 12 karya contoh sebagai pengganti database |
+| [dist/styles.css](dist/styles.css) | Token desain, tampilan, dan tata letak untuk desktop maupun ponsel |
+| [server.mjs](server.mjs) | Server lokal tanpa paket tambahan |
+| [tests/](tests/) | Tes logika, pemeriksaan browser, pemeriksaan warna, dan kontrol kesamaan data dengan Eksperimen 1 |
+| [catatan/](catatan/) | Hasil pengujian, perbandingan, catatan iterasi, rencana uji responden, sumber, bukti, dan screenshot |
+| [PRD.md](PRD.md) dan lima dokumen UX Skill | Enam dokumen masukan Eksperimen 2 |
+| [CHANGELOG.md](CHANGELOG.md) | Riwayat perubahan beserta tanggal dan jamnya |
 
-## Cara mencoba
+Isi folder `catatan/` adalah sebagai berikut.
 
-Buka **Dashboard** untuk melihat ringkasan koleksi dan memilih hasil per jenis karya. Panel **Dokumen masukan** memuat keenam spesifikasi yang dipakai dalam Eksperimen 2.
+1. [HASIL-EKSPERIMEN.md](catatan/HASIL-EKSPERIMEN.md): hasil pengujian teknis.
+2. [PERBANDINGAN-A-B.md](catatan/PERBANDINGAN-A-B.md): rincian perbandingan Eksperimen 1 dan Eksperimen 2.
+3. [PROMPT-DAN-ITERASI.md](catatan/PROMPT-DAN-ITERASI.md): permintaan, prompt, dan tahapan pengerjaan.
+4. [PANDUAN-UJI-RESPONDEN.md](catatan/PANDUAN-UJI-RESPONDEN.md): rencana uji usability dengan responden.
+5. [SUMBER.md](catatan/SUMBER.md): sumber yang dipakai dan cara adaptasinya.
 
-1. Cari **usability** dari beranda: muncul empat karya.
-2. Ubah kata kunci menjadi **machine learning** dari halaman hasil: muncul satu karya.
-3. Buka **Advanced Search**, kosongkan kata kunci, lalu isi penulis **Nadia**, tahun **2024–2024**, program **Informatika**, jenis **Artikel**.
-4. Pratinjau menunjukkan satu karya. Pilih **Terapkan pencarian** untuk membuka hasil.
-5. Coba **Ubah kriteria** lalu **Batal**, atau hapus satu chip kriteria.
-6. Buka **Lihat detail** lalu **Kembali ke hasil**. Kriteria tetap tersimpan.
+## 5. Link Website
 
-**Kosongkan isian** hanya membersihkan draft. **Hapus filter** di hasil mempertahankan kata kunci. **Reset pencarian** membersihkan seluruh kriteria.
+Aplikasi dapat dibuka melalui tautan berikut.
 
-## Menjalankan di komputer
+- Beranda: https://mecaaww.github.io/rekayasa-interaksi-eksperimen-2-umm/
+- Dashboard: https://mecaaww.github.io/rekayasa-interaksi-eksperimen-2-umm/#/dashboard
 
-Diperlukan Node.js; diverifikasi pada Node 24.22.1. Aplikasi tidak memerlukan pemasangan paket.
+Website ini dipublikasikan melalui GitHub Pages dari branch `gh-pages`, yang berisi salinan folder `dist/`. Konfigurasi hosting awal pada `.openai/hosting.json` bersifat privat dan hanya dapat dibuka dengan akun pemilik, sehingga tautan yang dipakai untuk tugas adalah tautan GitHub Pages di atas.
+
+Langkah berikut dapat dipakai untuk mencoba fitur utama.
+
+1. Dari beranda, cari kata kunci `usability`. Empat karya contoh akan muncul.
+2. Di halaman hasil, ganti kata kunci menjadi `machine learning`. Satu karya akan muncul.
+3. Buka Advanced Search, kosongkan kata kunci, lalu isi penulis `Nadia`, tahun `2024` sampai `2024`, program studi `Informatika`, dan jenis karya `Artikel`.
+4. Panel Pratinjau menunjukkan satu karya. Pilih Terapkan pencarian untuk membuka hasilnya.
+5. Coba pilih Ubah kriteria lalu Batal, atau hapus salah satu penanda kriteria pada halaman hasil.
+6. Pilih Lihat detail, lalu Kembali ke hasil. Kriteria pencarian masih tersimpan.
+
+Tombol Kosongkan isian hanya membersihkan isian form yang belum diterapkan. Tombol Hapus filter pada halaman hasil mempertahankan kata kunci, sedangkan Reset pencarian menghapus seluruh kriteria. Halaman Dashboard menampilkan ringkasan koleksi dan tautan ke keenam dokumen masukan.
+
+## 6. Perbandingan PRD Only dan PRD + UX Skill
+
+Kedua eksperimen memakai produk yang sama, kebutuhan UX01–UX07 yang sama, 12 data karya contoh yang sama, serta label, font, dan teknologi yang sama. Hasil pencarian keduanya juga identik pada 16.800 kombinasi pencarian yang diuji. Dengan demikian, perbedaan di bawah ini berasal dari dokumen masukan dan hasil implementasi agen.
+
+| Aspek | Eksperimen 1 (PRD Only) | Eksperimen 2 (PRD + UX Skill) |
+| --- | --- | --- |
+| Dokumen masukan | PRD.md | PRD.md, UX-SPEC.md, DESIGN-SYSTEM.md, INTERACTION-SPEC.md, ACCEPTANCE-CRITERIA.md, dan AGENTS.md |
+| Aturan tampilan | Ditentukan sendiri oleh agen saat implementasi | Token warna dan komponen sudah ditetapkan di DESIGN-SYSTEM.md sebelum kode ditulis |
+| Aturan interaksi | Diterjemahkan langsung oleh agen dari kebutuhan PRD | Isian sementara, tombol Batal, penghapusan kriteria, penyimpanan di URL, dan perpindahan fokus sudah dirinci di INTERACTION-SPEC.md |
+| Form Advanced Search | Label, petunjuk, dan penerapan kriteria | Kolom dikelompokkan dan dilengkapi pratinjau jumlah hasil serta kriteria yang belum diterapkan |
+| Kriteria aktif | Ringkasan kriteria dengan tombol ubah dan reset | Penanda kriteria yang dapat dihapus satu per satu |
+| Kondisi pencarian | Hasil, hasil kosong, dan validasi tahun | Kondisi memuat, gagal memuat dengan tombol Coba lagi, isian tidak valid, dan hasil kosong dibedakan |
+| Dashboard | Ringkasan koleksi dan satu dokumen masukan (PRD) | Ringkasan koleksi dan enam dokumen masukan |
+| Verifikasi teknis | 10 tes logika dan 16 pemeriksaan browser | 12 tes logika, 22 pemeriksaan browser, kontrol kesamaan data dan hasil, serta pemeriksaan 22 pasangan warna |
+
+Jumlah tes pada kedua eksperimen berbeda karena cakupan spesifikasinya berbeda. Oleh karena itu, angka tersebut tidak dapat dibaca sebagai skor kualitas. Eksperimen 2 juga dikerjakan setelah Eksperimen 1 oleh agen yang sama, sehingga perbedaan hasil tidak dapat dianggap hanya berasal dari jumlah dokumen masukan. Rincian perbandingan ada di [catatan/PERBANDINGAN-A-B.md](catatan/PERBANDINGAN-A-B.md).
+
+Perbandingan dari sisi pengguna, yaitu keberhasilan tugas, waktu pengerjaan, tingkat kemudahan tugas (SEQ), dan skor SUS, diukur melalui uji usability pada Worksheet 13. Hasilnya ditambahkan pada bagian ini setelah data responden terkumpul.
+
+## 7. Menjalankan di Komputer
+
+Aplikasi memerlukan Node.js dan tidak memerlukan pemasangan paket. Pengujian dilakukan pada Node.js 24.22.1. Jalankan perintah berikut dari folder proyek.
 
 ```sh
 npm start
 ```
 
-Buka http://127.0.0.1:4174 dari browser. Jalankan dari folder proyek, bukan dengan membuka `index.html` melalui `file://`. Untuk port lain di PowerShell:
+Setelah itu, buka http://127.0.0.1:4174 di browser. Berkas `dist/index.html` tidak dapat dibuka langsung sebagai `file://` karena aplikasi memakai JavaScript modules.
+
+Jika port tersebut sedang dipakai aplikasi lain, tentukan port melalui `PORT`. Contoh pada PowerShell:
 
 ```powershell
 $env:PORT = '4175'
 npm start
 ```
 
-## Pengujian
+## 8. Pengujian
+
+Tes logika dan pemeriksaan warna dijalankan dengan perintah berikut.
 
 ```sh
 npm test
 node tests/design-check.mjs
 ```
 
-Pada versi 1.1, 12 tes logika dan 22 pemeriksaan browser lulus, termasuk T21–T23 untuk Dashboard. Tes browser memerlukan Playwright pada lingkungan pengujian dan server lokal yang aktif:
+Pada versi 1.1, sebanyak 12 tes logika dan 22 pemeriksaan browser lulus, termasuk T21–T23 untuk Dashboard. Pemeriksaan browser memerlukan Playwright dan server lokal yang sedang berjalan.
 
 ```sh
 node tests/browser-check.mjs
 ```
 
-`PLAYWRIGHT_ENTRY` dapat menunjuk berkas `playwright/index.mjs` dan `BROWSER_EXECUTABLE` dapat menunjuk Chrome. `BASE_URL` dapat diisi bila port berubah. Dependensi ini hanya untuk pemeriksaan, bukan penggunaan aplikasi.
+Lokasi Playwright dapat diatur melalui `PLAYWRIGHT_ENTRY`, lokasi Chrome melalui `BROWSER_EXECUTABLE`, dan alamat server melalui `BASE_URL` bila port berubah. Paket tersebut hanya diperlukan untuk pemeriksaan, bukan untuk menjalankan aplikasi.
 
-Pemeriksaan kontrol terhadap Eksperimen 1:
+Kesamaan data dan hasil pencarian dengan Eksperimen 1 diperiksa dengan perintah berikut.
 
 ```sh
 node tests/baseline-parity.mjs
 ```
 
-Perintah terakhir membaca commit pembanding `eksperimen-1-v1.1` dari repositori `eksperimen-1-repository-umm` di sebelah folder ini. `BASELINE_ROOT` dapat menentukan lokasi repositori A lain.
+Perintah ini membaca commit pembanding `eksperimen-1-v1.1` dari folder `eksperimen-1-repository-umm` yang berada di samping folder ini. Lokasi lain dapat ditentukan melalui `BASELINE_ROOT`.
 
-## Deployment
+## 9. Batasan
 
-Aplikasi berupa file statis di folder `dist/`. Branch `gh-pages` berisi salinan isi `dist/` dan dipublikasikan oleh GitHub Pages ke https://mecaaww.github.io/rekayasa-interaksi-eksperimen-2-umm/. Setelah aplikasi di `dist/` diubah, perbarui juga branch `gh-pages` agar situsnya ikut berubah.
+Aplikasi ini adalah prototipe antarmuka untuk eksperimen akademik, bukan situs resmi UMM. Datanya sama dengan Eksperimen 1 dan seluruhnya merupakan data contoh. Aplikasi tidak terhubung ke database UMM dan tidak menyediakan akun pengguna, unggah karya, maupun unduh dokumen asli.
 
-Repository GitHub ini bersifat publik. Hosting awal yang dikonfigurasi di `.openai/hosting.json` bersifat privat dan hanya bisa dibuka dengan akun pemilik.
+Font DM Sans dimuat dari Google Fonts dengan Arial dan sans-serif sebagai cadangan. Kata kunci hanya disimpan pada bagian hash URL dan tidak dikirim ke mesin pencari eksternal.
 
-## Catatan eksperimen
+Hash keenam dokumen versi 1.0 tercatat di `catatan/input-manifest.json`. Isi `PRD.md` sama dengan bagian PRD pada README ini.
 
-- [Hasil pengujian teknis](catatan/HASIL-EKSPERIMEN.md)
-- [Perbandingan teramati A/B](catatan/PERBANDINGAN-A-B.md)
-- [Prompt dan iterasi](catatan/PROMPT-DAN-ITERASI.md)
-- [Panduan uji responden](catatan/PANDUAN-UJI-RESPONDEN.md)
-- [Sumber dan adaptasi](catatan/SUMBER.md)
-
-## Struktur dan batas
-
-- `PRD.md`, empat dokumen UX Skill, dan `AGENTS.md`: enam dokumen input. Hash versi 1.0 tercatat di `catatan/input-manifest.json` dan tersimpan di tag `eksperimen-2-v1`. Versi 1.1 menambahkan Dashboard. Isi `PRD.md` sama dengan bagian PRD di README ini.
-- `CHANGELOG.md`: riwayat perubahan per versi beserta tanggal dan jamnya.
-- `dist/`: aplikasi statis dan 12 karya fiktif.
-- `tests/`: tes logika, browser, warna, serta kontrol dataset dan hasil.
-- `catatan/`: sumber, iterasi, laporan, bukti JSON, dan screenshot.
-- `server.mjs`: server lokal.
-
-Data sama dengan Eksperimen 1. Aplikasi tidak terhubung dengan database UMM dan tidak menyediakan akun, unggah, atau unduh karya asli. DM Sans dimuat melalui Google Fonts, dengan Arial/sans-serif sebagai cadangan bila layanan font tidak tersedia. Kata kunci berada di URL bagian hash, bukan dikirim ke mesin pencarian eksternal.
-
-Kelulusan teknis belum membuktikan kemudahan penggunaan oleh responden. Hasil uji usability U01–U04 dilaporkan pada Worksheet 13. Versi A tetap berada di repository terpisah. Rilis pembanding B ditandai `eksperimen-2-v1`, dan versi 1.1 dengan Dashboard berada di branch `main`.
+Kelulusan tes teknis belum membuktikan bahwa aplikasi mudah digunakan oleh responden. Kriteria U01–U04 diuji melalui uji usability pada Worksheet 13.

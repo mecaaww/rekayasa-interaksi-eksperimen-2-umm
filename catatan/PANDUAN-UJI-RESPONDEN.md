@@ -1,40 +1,49 @@
-# Panduan Uji Responden A/B
+# Rencana Uji Usability dengan Responden
 
-Dokumen ini merupakan rancangan pengumpulan data. **Belum ada hasil responden.**
+Dokumen ini berisi rencana uji usability untuk membandingkan Eksperimen 1 (Versi A, PRD Only) dan Eksperimen 2 (Versi B, PRD + UX Skill). Pengujian dilaksanakan pada Worksheet 13. Dokumen ini hanya memuat rencana. Hasil pengujian dilaporkan pada laporan Worksheet 13 dan ditambahkan ke README setelah data responden terkumpul.
 
-## Pelaksanaan
+## 1. Metode
 
-Gunakan A versi 1.1 dan B versi 1.0, perangkat serta jaringan yang sama. Pastikan akses privat sudah tersedia atau jalankan lokal. Jelaskan bahwa koleksi adalah data contoh. Gunakan kode responden anonim, minta kesediaan mereka, dan catat urutan aplikasi. Bila memungkinkan, sebagian mencoba A lalu B dan sebagian B lalu A.
+| Aspek | Ketentuan |
+| --- | --- |
+| Jenis pengujian | Uji usability mandiri (*unmoderated*) melalui Google Form |
+| Responden | R1, R2, dan R3, yaitu mahasiswa yang diwawancarai pada WS 5, dengan kode responden anonim |
+| Rancangan | Setiap responden mencoba kedua versi dengan tiga tugas yang sama |
+| Urutan versi | R1 dan R3 mencoba Versi A lalu Versi B, sedangkan R2 mencoba Versi B lalu Versi A, untuk mengurangi efek belajar |
+| Versi yang diuji | Versi A: https://mecaaww.github.io/rekayasa-interaksi-eksperimen-1-umm/ (versi 1.2). Versi B: https://mecaaww.github.io/rekayasa-interaksi-eksperimen-2-umm/ (versi 1.1) |
+| Perangkat | Laptop atau komputer milik responden |
+| Durasi | Sekitar 20 menit |
 
-Mulai tiap tugas dari kondisi yang ditetapkan. Baca tugas tanpa menjelaskan tombol yang harus dipilih. Ukur waktu dari tugas selesai dibacakan sampai peserta menyatakan selesai; catat jika fasilitator memberi bantuan. Jangan mengisi nilai sebelum pengamatan.
+Form dibuka dengan persetujuan responden dan penjelasan bahwa koleksi berisi data contoh. Instruksi tugas ditulis netral dan tidak menyebutkan tombol yang harus dipilih.
 
-## Tugas yang sama untuk kedua versi
+## 2. Tugas
 
-| ID | Kondisi awal | Instruksi peserta | Indikator teramati |
-| --- | --- | --- | --- |
-| U01 | Beranda | Cari referensi tentang usability, kemudian ganti pencarian menjadi machine learning dari halaman hasil. | Hasil 4 lalu 1; tidak kembali ke beranda saat mencari ulang |
-| U02 | Beranda baru | Temukan artikel yang ditulis Nadia, tahun 2024, dari Informatika. | Karya demo-08 ditemukan melalui kriteria yang sesuai |
-| U03 | Hasil U02 | Sebutkan kriteria yang sedang aktif. Hilangkan batas program studi tanpa menghilangkan kriteria lain, lalu jelaskan hasilnya. | Kriteria diidentifikasi benar, program hilang, kriteria lain bertahan; boleh melalui form pada kedua versi |
-| U04 | Hasil yang tersedia | Buka detail karya itu, lalu kembali ke daftar hasil sebelumnya. | Detail sesuai dan konteks pencarian bertahan |
+Tugas, kunci jawaban, dan tautan awal yang sama dipakai untuk kedua versi.
 
-Pada U03, jangan memerintahkan peserta menggunakan chip karena A tidak memiliki kontrol yang sama. Nilai tujuan pengguna, bukan jalur khusus B.
+| Tugas | Kriteria | Kondisi awal | Instruksi kepada responden | Dinyatakan berhasil jika |
+| --- | --- | --- | --- | --- |
+| T1 | U01 | Beranda | Carilah karya ilmiah tentang usability. Setelah hasilnya muncul, carilah karya tentang machine learning. | Jumlah karya untuk machine learning dijawab dengan benar, yaitu 1 karya |
+| T2 | U02 | Beranda | Temukan artikel karya mahasiswa bernama Nadia yang terbit tahun 2024 dari Program Studi Informatika. | Judul yang ditulis adalah "Perancangan Antarmuka Pencarian Repository Berbasis Kebutuhan Pengguna" |
+| T3 | U03 dan U04 | Halaman hasil dengan kriteria penulis Nadia, tahun 2024 sampai 2024, Program Studi Informatika, dan jenis karya Artikel | (a) Perhatikan kriteria yang sedang dipakai. (b) Tampilkan karya dari semua program studi dengan kriteria lain tetap sama. (c) Buka informasi lengkap karya yang tampil, lalu kembali ke daftar hasil. | Kriteria awal dan kriteria tersisa disebutkan dengan benar, penulis karya disebutkan dengan benar, dan responden menyatakan kriteria masih sama setelah kembali |
 
-## Lembar pencatatan kosong
+Pada T3, responden tidak diarahkan untuk memakai penanda kriteria karena Versi A tidak memiliki kontrol yang sama. Yang dinilai adalah tercapainya tujuan pengguna, bukan jalur khusus pada Versi B.
 
-Duplikasi tabel ini untuk setiap responden dan versi.
+## 3. Data yang Dikumpulkan
 
-Kode responden: _____ · Versi/tag: _____ · Urutan A/B: _____ · Perangkat/lebar layar: _____ · Tanggal: _____
+1. Data responden: program studi, semester, tahap tugas akhir, pengalaman memakai repository dan Advanced Search, sumber referensi, perangkat, dan browser.
+2. Setiap tugas: jawaban verifikasi, tingkat keberhasilan menurut responden, perkiraan waktu dalam kategori, jalur yang dipakai, tingkat kemudahan tugas (*Single Ease Question*, skala 1–7), dan hal yang membingungkan.
+3. Setiap versi: sepuluh pernyataan System Usability Scale (SUS) versi bahasa Indonesia dengan skala 1–5, serta bagian yang paling membingungkan dan paling membantu.
+4. Bagian akhir: perbandingan enam aspek antara kedua versi, versi yang dipilih, alasan pemilihan, dan saran.
 
-| Tugas | Sukses / gagal / tidak diuji | Waktu (detik) | Kesalahan / salah klik | Bantuan fasilitator | Catatan peserta |
-| --- | --- | --- | --- | --- | --- |
-| U01 | Belum diisi | — | — | — | — |
-| U02 | Belum diisi | — | — | — | — |
-| U03 | Belum diisi | — | — | — | — |
-| U04 | Belum diisi | — | — | — | — |
+## 4. Analisis
 
-Pertanyaan akhir: bagian mana yang paling membingungkan; petunjuk apa yang membantu; apakah peserta memahami perbedaan draft dan kriteria yang sudah diterapkan.
+1. Keberhasilan tugas dibagi menjadi tiga kategori. Berhasil (B) jika jawaban verifikasi benar dan responden menyatakan berhasil dengan mudah. Berhasil dengan kesulitan (BK) jika jawaban benar tetapi responden sempat bingung. Gagal (G) jika jawaban salah atau responden menyatakan tidak berhasil.
+2. Skor SUS dihitung menjadi skala 0–100, lalu ditafsirkan dengan rentang penerimaan Bangor dkk. (2008).
+3. Nilai SEQ, perkiraan waktu, dan jalur yang dipakai dibandingkan per tugas antara kedua versi.
+4. Masalah usability diberi tingkat keparahan Nielsen (0–4), lalu dipetakan menjadi prioritas perbaikan P1 sampai P3.
 
-## Analisis setelah data tersedia
+Karena jumlah responden hanya tiga, seluruh angka dibaca secara deskriptif dan tidak diuji secara statistik. Waktu pengerjaan merupakan perkiraan dari responden, bukan hasil pengukuran. Salah klik dan bantuan tidak dapat diamati secara langsung pada pengujian mandiri, sehingga keduanya digantikan oleh pertanyaan tentang jalur yang dipakai dan hal yang membingungkan. Status U01–U04 tetap Not Tested sampai data responden benar-benar tersedia.
 
-Laporkan jumlah peserta dan keberhasilan sebagai jumlah berhasil/jumlah dicoba. Bandingkan waktu hanya pada tugas dan kondisi yang setara; bedakan hasil dengan bantuan. Sajikan median waktu, kesalahan, dan pola komentar tanpa mengubah catatan mentah. Nyatakan keterbatasan jumlah peserta dan efek belajar. Kriteria U01–U04 tetap **Not Tested** sampai pengujian nyata dilakukan.
+## 5. Perubahan dari Rancangan Awal
 
+Rancangan awal yang disusun pada 17 November 2026 (commit `e84a013`) memakai pengujian dengan fasilitator, empat tugas, dan pengukuran waktu dalam detik. Pada Worksheet 13, pengujian diubah menjadi pengujian mandiri melalui Google Form agar dapat diisi responden dari tempat masing-masing. Tugas U03 dan U04 digabung menjadi T3 agar durasi pengisian sekitar 20 menit. Versi yang diuji adalah versi terbaru yang dapat dibuka melalui website, yaitu Versi A 1.2 dan Versi B 1.1. Fungsi pencariannya sama dengan rilis pembanding, ditambah menu Dashboard.
