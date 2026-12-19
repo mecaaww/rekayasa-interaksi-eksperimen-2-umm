@@ -6,7 +6,12 @@ Dokumen ini mencatat perubahan pada Eksperimen 2 (PRD + UX Skill). Catatan disus
 
 | Tanggal | Jam | Commit | Versi | Isi update |
 | --- | --- | --- | --- | --- |
-| 19 Des 2026 | 04.02 | – | Dokumentasi | Identitas mahasiswa ditambahkan di awal README |
+| 19 Des 2026 | 09.08 | – | Dokumentasi | Hasil uji usability Worksheet 13 dengan tiga responden ditambahkan |
+| 19 Des 2026 | 09.07 | `535e8e4` (branch `gh-pages`) | Pengujian | Website diterbitkan ulang tanpa kode UXtweak |
+| 19 Des 2026 | 09.07 | `4e6b890` | Pengujian | Kode UXtweak dilepas setelah pengujian selesai |
+| 19 Des 2026 | 04.42 | `756d93e` (branch `gh-pages`) | Pengujian | Website diterbitkan ulang dengan kode UXtweak |
+| 19 Des 2026 | 04.41 | `cb9c828` | Pengujian | Kode UXtweak dipasang pada `dist/index.html` untuk uji usability |
+| 19 Des 2026 | 04.02 | `ca9c6b0` | Dokumentasi | Identitas mahasiswa ditambahkan di awal README |
 | 18 Des 2026 | 20.44 | `30b5b0b` | Dokumentasi | Penulisan README, CHANGELOG, keenam dokumen masukan, dan catatan eksperimen dirapikan |
 | 18 Des 2026 | 20.22 | `0fc2a29` | Dokumentasi | Branch `main` disamakan dengan versi terbaru |
 | 17 Des 2026 | 16.17 | `e31e875` | Dokumentasi | Baris 17 Desember ditambahkan pada tabel ini |
@@ -23,6 +28,20 @@ Dokumen ini mencatat perubahan pada Eksperimen 2 (PRD + UX Skill). Catatan disus
 | 17 Nov 2026 | 19.22 | `aac6293` | 1.0 | Keenam dokumen masukan ditetapkan sebelum kode ditulis, dan dataset disalin dari Eksperimen 1 |
 
 Selisih waktu antara commit `b1c178f` (19.28) dan `e84a013` (23.12) sudah termasuk jeda, sehingga bukan durasi kerja aktif. Rinciannya ada di `catatan/waktu-pengerjaan.json`. Pembaruan dokumentasi 12 Desember dibuat dari salinan di GitHub yang saat itu masih versi 1.0, karena update Dashboard 6 Desember belum di-push. Kedua jalur tersebut baru digabung pada 17 Desember.
+
+## 19 Desember 2026: Uji Usability dengan Responden
+
+Fungsi dan tampilan aplikasi tidak berubah. Pembaruan ini dikerjakan dengan Claude (Claude Code).
+
+### Ditambahkan
+
+- Kode UXtweak pada `dist/index.html` untuk merekam sesi uji usability Worksheet 13. Kode ini dilepas kembali setelah pengujian selesai.
+
+### Diubah
+
+- README bagian 6 memuat perbandingan kedua versi dari sisi pengguna.
+- Status U01–U04 pada `catatan/HASIL-EKSPERIMEN.md` diisi sesuai rekaman responden.
+- `catatan/PANDUAN-UJI-RESPONDEN.md` disesuaikan dengan pelaksanaan. Rencana uji dengan Google Form tidak dilaksanakan dan diganti dengan UXtweak.
 
 ## 19 Desember 2026: Identitas Mahasiswa
 

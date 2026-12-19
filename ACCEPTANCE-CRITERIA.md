@@ -44,7 +44,7 @@ Kriteria T01–T20 memeriksa alur pencarian, sedangkan T21–T23 memeriksa Dashb
 
 ## 3. Kriteria Uji Responden
 
-Status awal U01–U04 adalah Not Tested. Kriteria ini wajib dipenuhi untuk menyimpulkan keberhasilan UX, tetapi tidak menjadi syarat teknis untuk menerbitkan prototipe agar dapat diuji.
+Status awal U01–U04 adalah Not Tested. Hasil uji pada 19 Desember 2026 dicatat di [HASIL-EKSPERIMEN.md](catatan/HASIL-EKSPERIMEN.md#3-kriteria-uji-responden). Kriteria ini wajib dipenuhi untuk menyimpulkan keberhasilan UX, tetapi tidak menjadi syarat teknis untuk menerbitkan prototipe agar dapat diuji.
 
 | Kode | Skenario | Data yang dikumpulkan |
 | --- | --- | --- |

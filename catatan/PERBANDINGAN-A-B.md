@@ -41,4 +41,4 @@ Durasi kerja aktif kedua eksperimen juga tidak diukur dengan batas yang sepenuhn
 
 ## 4. Pengujian dengan Responden
 
-Untuk menilai UX, kedua versi diuji dengan tugas, data, dan perangkat yang sama, dan urutan versinya divariasikan antarresponden. Rencana pengujian tersedia di [PANDUAN-UJI-RESPONDEN.md](PANDUAN-UJI-RESPONDEN.md). Hasilnya dilaporkan pada laporan Worksheet 13.
+Kedua versi diuji oleh tiga responden pada 19 Desember 2026 dengan tugas dan data yang sama. Semua responden mengerjakan Versi A lebih dulu, sehingga waktu pada Versi B dapat dipengaruhi oleh pengalaman dari Versi A. Cara pengujian dijelaskan di [PANDUAN-UJI-RESPONDEN.md](PANDUAN-UJI-RESPONDEN.md), dan hasilnya diringkas di [README](../README.md#6-perbandingan-prd-only-dan-prd--ux-skill).

@@ -55,14 +55,14 @@ Pemeriksaan [kontras warna](bukti/kontras.json) mencakup token teks utama, teks 
 
 ## 3. Kriteria Uji Responden
 
-| Kode | Status | Alasan |
+| Kode | Status | Hasil pengamatan pada Versi B |
 | --- | --- | --- |
-| U01 | Not Tested | Pencarian ulang oleh responden belum diamati |
-| U02 | Not Tested | Pemahaman dan pengisian Advanced Search oleh responden belum diamati |
-| U03 | Not Tested | Pemahaman responden terhadap kriteria aktif belum diamati |
-| U04 | Not Tested | Tindakan membuka detail dan kembali tanpa arahan belum diamati |
+| U01 | 2 dari 3 Pass | R1 dan R2 mencari machine learning dari halaman hasil. R3 mengganti kata kunci dari halaman hasil, tetapi tidak mencari machine learning |
+| U02 | Not Tested | Semua responden menemukan artikelnya, tetapi melalui kata kunci dan program studi, bukan Advanced Search |
+| U03 | Not Tested | R1 membuka halaman langkah 3 tanpa mengubah kriteria. R2 dan R3 tidak membukanya |
+| U04 | Not Tested | Langkah ini tidak dikerjakan. Pada langkah lain, R2 dan R3 kembali dari detail ke hasil dengan kriteria yang tetap tersimpan |
 
-Pengujian dengan responden dilaksanakan pada Worksheet 13 sesuai [rencana uji](PANDUAN-UJI-RESPONDEN.md). Tidak ada skor UX, waktu responden, hasil wawancara, atau klaim peningkatan kemudahan yang diisi tanpa data nyata.
+Pengujian dengan tiga responden dilaksanakan pada 19 Desember 2026 sesuai [panduan uji](PANDUAN-UJI-RESPONDEN.md). Analisis lengkapnya ada di laporan Worksheet 13.
 
 ## 4. Temuan selama Pengerjaan
 
@@ -75,7 +75,7 @@ Pengujian dengan responden dilaksanakan pada Worksheet 13 sesuai [rencana uji](P
 
 Catatan waktu tersimpan di [waktu-pengerjaan.json](waktu-pengerjaan.json). Waktu dari penyimpanan dokumen sampai pemeriksaan browser pertama yang lulus adalah sekitar 11 menit 31 detik. Waktu riset dan penyusunan dokumen sebelumnya tidak termasuk. Setelah itu ada jeda sebelum verifikasi dan pengemasan dilanjutkan, sehingga durasi kerja aktif secara keseluruhan tidak dapat dihitung dengan andal. Selisih waktu commit tidak dapat dipakai untuk menyatakan bahwa B lebih cepat.
 
-Hasil teknis menunjukkan bahwa implementasi dapat dijalankan dan perilaku yang ditetapkan dapat diulang. Pengujian ini belum mencakup koneksi ke layanan UMM, berkas karya asli, uji beban, audit keamanan menyeluruh, maupun uji responden. Perbandingan dengan A dijelaskan di [PERBANDINGAN-A-B.md](PERBANDINGAN-A-B.md).
+Hasil teknis menunjukkan bahwa implementasi dapat dijalankan dan perilaku yang ditetapkan dapat diulang. Pengujian ini belum mencakup koneksi ke layanan UMM, berkas karya asli, uji beban, maupun audit keamanan menyeluruh. Perbandingan dengan A dijelaskan di [PERBANDINGAN-A-B.md](PERBANDINGAN-A-B.md).
 
 ## 6. Pemeriksaan Dashboard Versi 1.1
 

@@ -237,7 +237,16 @@ Kedua eksperimen memakai produk yang sama, kebutuhan UX01–UX07 yang sama, 12 d
 
 Jumlah tes pada kedua eksperimen berbeda karena cakupan spesifikasinya berbeda. Oleh karena itu, angka tersebut tidak dapat dibaca sebagai skor kualitas. Eksperimen 2 juga dikerjakan setelah Eksperimen 1 oleh agen yang sama, sehingga perbedaan hasil tidak dapat dianggap hanya berasal dari jumlah dokumen masukan. Rincian perbandingan ada di [catatan/PERBANDINGAN-A-B.md](catatan/PERBANDINGAN-A-B.md).
 
-Perbandingan dari sisi pengguna, yaitu keberhasilan tugas, waktu pengerjaan, tingkat kemudahan tugas (SEQ), dan skor SUS, diukur melalui uji usability pada Worksheet 13. Hasilnya ditambahkan pada bagian ini setelah data responden terkumpul.
+Perbandingan dari sisi pengguna diperoleh dari uji usability Worksheet 13 pada 19 Desember 2026. Tiga responden mengerjakan langkah yang sama pada kedua versi melalui UXtweak, dan keberhasilannya dinilai dari rekaman.
+
+| Langkah | Eksperimen 1 (Versi A) | Eksperimen 2 (Versi B) |
+| --- | --- | --- |
+| 1. Mencari ulang dari halaman hasil | 3 dari 3 berhasil, median 42 detik | 2 dari 3 berhasil, median 19,5 detik |
+| 2. Menemukan artikel tertentu | 3 dari 3 berhasil, median 24 detik | 3 dari 3 berhasil, median 15 detik |
+| 3a. Menghapus satu kriteria | 2 dari 3 berhasil dengan kesulitan, 1 gagal | 1 gagal, 2 tidak dikerjakan |
+| 3b. Membuka detail, lalu kembali ke hasil | Tidak dikerjakan | Tidak dikerjakan |
+
+Versi B lebih cepat pada langkah 1 dan 2, tetapi semua responden mengerjakan Versi A lebih dulu, sehingga sudah mengenal tugasnya. Langkah 3 pada Versi B juga belum diselesaikan, sehingga tombol hapus per kriteria belum terbukti membantu. Berdasarkan data ini, belum dapat disimpulkan versi mana yang lebih baik bagi pengguna.
 
 ## 7. Menjalankan di Komputer
 
@@ -285,8 +294,8 @@ Perintah ini membaca commit pembanding `eksperimen-1-v1.1` dari folder `eksperim
 
 Aplikasi ini adalah prototipe antarmuka untuk eksperimen akademik, bukan situs resmi UMM. Datanya sama dengan Eksperimen 1 dan seluruhnya merupakan data contoh. Aplikasi tidak terhubung ke database UMM dan tidak menyediakan akun pengguna, unggah karya, maupun unduh dokumen asli.
 
-Font DM Sans dimuat dari Google Fonts dengan Arial dan sans-serif sebagai cadangan. Kata kunci hanya disimpan pada bagian hash URL dan tidak dikirim ke mesin pencari eksternal.
+Font DM Sans dimuat dari Google Fonts dengan Arial dan sans-serif sebagai cadangan. Kata kunci hanya disimpan pada bagian hash URL dan tidak dikirim ke mesin pencari eksternal. Selama uji usability Worksheet 13 pada 19 Desember 2026, website sempat memuat kode UXtweak untuk merekam sesi responden. Kode tersebut sudah dilepas setelah pengujian selesai.
 
 Hash keenam dokumen versi 1.0 tercatat di `catatan/input-manifest.json`. Isi `PRD.md` sama dengan bagian PRD pada README ini.
 
-Kelulusan tes teknis belum membuktikan bahwa aplikasi mudah digunakan oleh responden. Kriteria U01–U04 diuji melalui uji usability pada Worksheet 13.
+Kelulusan tes teknis belum membuktikan bahwa aplikasi mudah digunakan oleh responden. Kriteria U01–U04 diuji oleh tiga responden pada Worksheet 13, dan hasil setiap kriteria ada di [HASIL-EKSPERIMEN.md](catatan/HASIL-EKSPERIMEN.md#3-kriteria-uji-responden).
