@@ -6,21 +6,22 @@ Dokumen ini mencatat perubahan pada Eksperimen 2 (PRD + UX Skill). Catatan disus
 
 | Tanggal | Jam | Commit | Versi | Isi update |
 | --- | --- | --- | --- | --- |
-| 19 Des 2026 | 09.08 | – | Dokumentasi | Hasil uji usability Worksheet 13 dengan tiga responden ditambahkan |
+| 19 Des 2026 | 09.25 | – | Dokumentasi | Nomor commit pada tabel ini disesuaikan setelah pesan commit dirapikan |
+| 19 Des 2026 | 09.08 | `357470f` | Dokumentasi | Hasil uji usability Worksheet 13 dengan tiga responden ditambahkan |
 | 19 Des 2026 | 09.07 | `535e8e4` (branch `gh-pages`) | Pengujian | Website diterbitkan ulang tanpa kode UXtweak |
-| 19 Des 2026 | 09.07 | `4e6b890` | Pengujian | Kode UXtweak dilepas setelah pengujian selesai |
+| 19 Des 2026 | 09.07 | `a2d75ce` | Pengujian | Kode UXtweak dilepas setelah pengujian selesai |
 | 19 Des 2026 | 04.42 | `756d93e` (branch `gh-pages`) | Pengujian | Website diterbitkan ulang dengan kode UXtweak |
-| 19 Des 2026 | 04.41 | `cb9c828` | Pengujian | Kode UXtweak dipasang pada `dist/index.html` untuk uji usability |
-| 19 Des 2026 | 04.02 | `ca9c6b0` | Dokumentasi | Identitas mahasiswa ditambahkan di awal README |
-| 18 Des 2026 | 20.44 | `30b5b0b` | Dokumentasi | Penulisan README, CHANGELOG, keenam dokumen masukan, dan catatan eksperimen dirapikan |
-| 18 Des 2026 | 20.22 | `0fc2a29` | Dokumentasi | Branch `main` disamakan dengan versi terbaru |
-| 17 Des 2026 | 16.17 | `e31e875` | Dokumentasi | Baris 17 Desember ditambahkan pada tabel ini |
+| 19 Des 2026 | 04.41 | `86e9276` | Pengujian | Kode UXtweak dipasang pada `dist/index.html` untuk uji usability |
+| 19 Des 2026 | 04.02 | `4b0d040` | Dokumentasi | Identitas mahasiswa ditambahkan di awal README |
+| 18 Des 2026 | 20.44 | `5a230e5` | Dokumentasi | Penulisan README, CHANGELOG, keenam dokumen masukan, dan catatan eksperimen dirapikan |
+| 18 Des 2026 | 20.22 | `9a96e5a` | Dokumentasi | Branch `main` disamakan dengan versi terbaru |
+| 17 Des 2026 | 16.17 | `ae999b0` | Dokumentasi | Baris 17 Desember ditambahkan pada tabel ini |
 | 17 Des 2026 | 15.52 | `31dc4e4` (branch `gh-pages`) | 1.1 | Website di GitHub Pages diperbarui ke versi 1.1 yang memuat Dashboard |
-| 17 Des 2026 | 15.51 | `102bb53` | 1.1 | Update Dashboard 6 Desember digabung dengan dokumentasi 12 Desember |
-| 12 Des 2026 | 10.20 | `366042d` | Dokumentasi | Tabel riwayat update ditambahkan |
-| 12 Des 2026 | 10.16 | `b2d1cdb` | Dokumentasi | Keterangan AI yang dipakai untuk pembaruan dokumentasi ditambahkan |
+| 17 Des 2026 | 15.51 | `98069f2` | 1.1 | Update Dashboard 6 Desember digabung dengan dokumentasi 12 Desember |
+| 12 Des 2026 | 10.20 | `6fc6806` | Dokumentasi | Tabel riwayat update ditambahkan |
+| 12 Des 2026 | 10.16 | `a225e35` | Dokumentasi | Keterangan AI yang dipakai untuk pembaruan dokumentasi ditambahkan |
 | 12 Des 2026 | 10.11 | `83b6e3f` (branch `gh-pages`) | 1.0 | Website dipublikasikan melalui GitHub Pages |
-| 12 Des 2026 | 10.10 | `35205bf` | Dokumentasi | README memuat PRD lengkap dan bagian UX Skill, serta CHANGELOG dibuat |
+| 12 Des 2026 | 10.10 | `5b36a33` | Dokumentasi | README memuat PRD lengkap dan bagian UX Skill, serta CHANGELOG dibuat |
 | 6 Des 2026 | 23.05 | `4f3028b` | 1.1 | Halaman Dashboard, pemeriksaan T21–T23, bukti tampilan, dan kontrol terhadap Eksperimen 1 |
 | 6 Des 2026 | 22.57 | `4266aec` | 1.1 | Keenam dokumen direvisi ke versi 1.1 untuk Dashboard (UX07 dan T21–T23) sebelum kode ditulis |
 | 17 Nov 2026 | 23.12 | `e84a013` (tag `eksperimen-2-v1`) | 1.0 | Pengujian T01–T20, bukti, laporan, perbandingan A dan B, serta rencana uji responden |
@@ -28,6 +29,10 @@ Dokumen ini mencatat perubahan pada Eksperimen 2 (PRD + UX Skill). Catatan disus
 | 17 Nov 2026 | 19.22 | `aac6293` | 1.0 | Keenam dokumen masukan ditetapkan sebelum kode ditulis, dan dataset disalin dari Eksperimen 1 |
 
 Selisih waktu antara commit `b1c178f` (19.28) dan `e84a013` (23.12) sudah termasuk jeda, sehingga bukan durasi kerja aktif. Rinciannya ada di `catatan/waktu-pengerjaan.json`. Pembaruan dokumentasi 12 Desember dibuat dari salinan di GitHub yang saat itu masih versi 1.0, karena update Dashboard 6 Desember belum di-push. Kedua jalur tersebut baru digabung pada 17 Desember.
+
+## 19 Desember 2026: Perapian Pesan Commit
+
+Baris co-author pada pesan commit sejak 12 Desember dihapus, sehingga nomor commit-nya berubah. Isi file, tanggal, dan urutan commit tidak berubah. Commit sebelum 12 Desember dan tag rilis tetap sama. Penggunaan Claude (Claude Code) tetap dicatat pada setiap bagian yang dikerjakannya.
 
 ## 19 Desember 2026: Uji Usability dengan Responden
 
@@ -76,7 +81,7 @@ Tidak ada perubahan pada kode aplikasi maupun enam dokumen masukan. Pembaruan in
 
 Tidak ada perubahan pada kode aplikasi maupun enam dokumen masukan. Pembaruan ini dibuat dari salinan di GitHub yang saat itu masih versi 1.0.
 
-Pembaruan dokumentasi dan deployment ini dikerjakan dengan Claude (Claude Code), sehingga commit-nya mencantumkan Claude sebagai co-author. Aplikasi dan enam dokumen masukan versi 1.0 dibuat dengan Codex pada 17 November 2026, sesuai [catatan iterasi](catatan/PROMPT-DAN-ITERASI.md). Hasil eksperimen tidak berubah.
+Pembaruan dokumentasi dan deployment ini dikerjakan dengan Claude (Claude Code). Aplikasi dan enam dokumen masukan versi 1.0 dibuat dengan Codex pada 17 November 2026, sesuai [catatan iterasi](catatan/PROMPT-DAN-ITERASI.md). Hasil eksperimen tidak berubah.
 
 ### Ditambahkan
 
